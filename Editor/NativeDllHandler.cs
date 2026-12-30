@@ -34,34 +34,6 @@ namespace Lachee.Discord.Editor
 					Debug.LogError("Discord RPC is unable to work in a .NET 2.0 SUBSET enviroment. Builds may not work and may hardcrash if not fixed. Please manually fix by changing player settings.");
 				}
 			}
-
-#if !UNITY_2019_1_OR_NEWER
-			FixLinkerSettings();
-#endif
 		}
-
-
-		static void FixLinkerSettings()
-        {
-			string linkPath = "Packages/com.lachee.discordrpc/Runtime/DiscordRPC.xml";
-			string cscPath = "Packages/com.lachee.discordrpc/Runtime/csc.rsp";
-			bool needsRefresh = false;
-
-			if (!File.Exists(linkPath)) {
-				string linkContent = "<linker><assembly fullname=\"DiscordRPC\" preserve=\"all\" /></linker>";
-				File.WriteAllText(linkPath, linkContent);
-				needsRefresh = true;
-			}
-
-			if (needsRefresh || !File.Exists(cscPath))
-			{
-				string cscContent = $"/res:{linkPath}";
-				File.WriteAllText(cscPath, cscContent);
-				needsRefresh = true;
-			}
-
-			if (needsRefresh)
-				AssetDatabase.Refresh();
-        }
 	}
 }
