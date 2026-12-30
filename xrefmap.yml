@@ -13,12 +13,6 @@ references:
   commentId: T:Lachee.Discord.Asset
   fullName: Lachee.Discord.Asset
   nameWithType: Asset
-- uid: Lachee.Discord.Asset.image
-  name: image
-  href: api/Lachee.Discord.Asset.html#Lachee_Discord_Asset_image
-  commentId: F:Lachee.Discord.Asset.image
-  fullName: Lachee.Discord.Asset.image
-  nameWithType: Asset.image
 - uid: Lachee.Discord.Asset.IsEmpty
   name: IsEmpty()
   href: api/Lachee.Discord.Asset.html#Lachee_Discord_Asset_IsEmpty
@@ -32,6 +26,12 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Asset.IsEmpty
   nameWithType: Asset.IsEmpty
+- uid: Lachee.Discord.Asset.image
+  name: image
+  href: api/Lachee.Discord.Asset.html#Lachee_Discord_Asset_image
+  commentId: F:Lachee.Discord.Asset.image
+  fullName: Lachee.Discord.Asset.image
+  nameWithType: Asset.image
 - uid: Lachee.Discord.Asset.snowflake
   name: snowflake
   href: api/Lachee.Discord.Asset.html#Lachee_Discord_Asset_snowflake
@@ -57,24 +57,33 @@ references:
   fullName: Lachee.Discord.Attributes.CharacterLimitAttribute
   nameWithType: CharacterLimitAttribute
 - uid: Lachee.Discord.Attributes.CharacterLimitAttribute.#ctor(System.Int32)
-  name: CharacterLimitAttribute(Int32)
+  name: CharacterLimitAttribute(int)
   href: api/Lachee.Discord.Attributes.CharacterLimitAttribute.html#Lachee_Discord_Attributes_CharacterLimitAttribute__ctor_System_Int32_
   commentId: M:Lachee.Discord.Attributes.CharacterLimitAttribute.#ctor(System.Int32)
-  fullName: Lachee.Discord.Attributes.CharacterLimitAttribute.CharacterLimitAttribute(System.Int32)
-  nameWithType: CharacterLimitAttribute.CharacterLimitAttribute(Int32)
+  name.vb: New(Integer)
+  fullName: Lachee.Discord.Attributes.CharacterLimitAttribute.CharacterLimitAttribute(int)
+  fullName.vb: Lachee.Discord.Attributes.CharacterLimitAttribute.New(Integer)
+  nameWithType: CharacterLimitAttribute.CharacterLimitAttribute(int)
+  nameWithType.vb: CharacterLimitAttribute.New(Integer)
 - uid: Lachee.Discord.Attributes.CharacterLimitAttribute.#ctor(System.Int32,System.Boolean)
-  name: CharacterLimitAttribute(Int32, Boolean)
+  name: CharacterLimitAttribute(int, bool)
   href: api/Lachee.Discord.Attributes.CharacterLimitAttribute.html#Lachee_Discord_Attributes_CharacterLimitAttribute__ctor_System_Int32_System_Boolean_
   commentId: M:Lachee.Discord.Attributes.CharacterLimitAttribute.#ctor(System.Int32,System.Boolean)
-  fullName: Lachee.Discord.Attributes.CharacterLimitAttribute.CharacterLimitAttribute(System.Int32, System.Boolean)
-  nameWithType: CharacterLimitAttribute.CharacterLimitAttribute(Int32, Boolean)
+  name.vb: New(Integer, Boolean)
+  fullName: Lachee.Discord.Attributes.CharacterLimitAttribute.CharacterLimitAttribute(int, bool)
+  fullName.vb: Lachee.Discord.Attributes.CharacterLimitAttribute.New(Integer, Boolean)
+  nameWithType: CharacterLimitAttribute.CharacterLimitAttribute(int, bool)
+  nameWithType.vb: CharacterLimitAttribute.New(Integer, Boolean)
 - uid: Lachee.Discord.Attributes.CharacterLimitAttribute.#ctor*
   name: CharacterLimitAttribute
   href: api/Lachee.Discord.Attributes.CharacterLimitAttribute.html#Lachee_Discord_Attributes_CharacterLimitAttribute__ctor_
   commentId: Overload:Lachee.Discord.Attributes.CharacterLimitAttribute.#ctor
   isSpec: "True"
+  name.vb: New
   fullName: Lachee.Discord.Attributes.CharacterLimitAttribute.CharacterLimitAttribute
+  fullName.vb: Lachee.Discord.Attributes.CharacterLimitAttribute.New
   nameWithType: CharacterLimitAttribute.CharacterLimitAttribute
+  nameWithType.vb: CharacterLimitAttribute.New
 - uid: Lachee.Discord.Attributes.CharacterLimitAttribute.enforce
   name: enforce
   href: api/Lachee.Discord.Attributes.CharacterLimitAttribute.html#Lachee_Discord_Attributes_CharacterLimitAttribute_enforce
@@ -282,14 +291,14 @@ references:
   fullName: Lachee.Discord.Control.UnityLogger
   nameWithType: UnityLogger
 - uid: Lachee.Discord.Control.UnityLogger.Error(System.String,System.Object[])
-  name: Error(String, Object[])
+  name: Error(string, params object[])
   href: api/Lachee.Discord.Control.UnityLogger.html#Lachee_Discord_Control_UnityLogger_Error_System_String_System_Object___
   commentId: M:Lachee.Discord.Control.UnityLogger.Error(System.String,System.Object[])
-  name.vb: Error(String, Object())
-  fullName: Lachee.Discord.Control.UnityLogger.Error(System.String, System.Object[])
-  fullName.vb: Lachee.Discord.Control.UnityLogger.Error(System.String, System.Object())
-  nameWithType: UnityLogger.Error(String, Object[])
-  nameWithType.vb: UnityLogger.Error(String, Object())
+  name.vb: Error(String, ParamArray Object())
+  fullName: Lachee.Discord.Control.UnityLogger.Error(string, params object[])
+  fullName.vb: Lachee.Discord.Control.UnityLogger.Error(String, ParamArray Object())
+  nameWithType: UnityLogger.Error(string, params object[])
+  nameWithType.vb: UnityLogger.Error(String, ParamArray Object())
 - uid: Lachee.Discord.Control.UnityLogger.Error*
   name: Error
   href: api/Lachee.Discord.Control.UnityLogger.html#Lachee_Discord_Control_UnityLogger_Error_
@@ -298,14 +307,14 @@ references:
   fullName: Lachee.Discord.Control.UnityLogger.Error
   nameWithType: UnityLogger.Error
 - uid: Lachee.Discord.Control.UnityLogger.Info(System.String,System.Object[])
-  name: Info(String, Object[])
+  name: Info(string, params object[])
   href: api/Lachee.Discord.Control.UnityLogger.html#Lachee_Discord_Control_UnityLogger_Info_System_String_System_Object___
   commentId: M:Lachee.Discord.Control.UnityLogger.Info(System.String,System.Object[])
-  name.vb: Info(String, Object())
-  fullName: Lachee.Discord.Control.UnityLogger.Info(System.String, System.Object[])
-  fullName.vb: Lachee.Discord.Control.UnityLogger.Info(System.String, System.Object())
-  nameWithType: UnityLogger.Info(String, Object[])
-  nameWithType.vb: UnityLogger.Info(String, Object())
+  name.vb: Info(String, ParamArray Object())
+  fullName: Lachee.Discord.Control.UnityLogger.Info(string, params object[])
+  fullName.vb: Lachee.Discord.Control.UnityLogger.Info(String, ParamArray Object())
+  nameWithType: UnityLogger.Info(string, params object[])
+  nameWithType.vb: UnityLogger.Info(String, ParamArray Object())
 - uid: Lachee.Discord.Control.UnityLogger.Info*
   name: Info
   href: api/Lachee.Discord.Control.UnityLogger.html#Lachee_Discord_Control_UnityLogger_Info_
@@ -327,14 +336,14 @@ references:
   fullName: Lachee.Discord.Control.UnityLogger.Level
   nameWithType: UnityLogger.Level
 - uid: Lachee.Discord.Control.UnityLogger.Trace(System.String,System.Object[])
-  name: Trace(String, Object[])
+  name: Trace(string, params object[])
   href: api/Lachee.Discord.Control.UnityLogger.html#Lachee_Discord_Control_UnityLogger_Trace_System_String_System_Object___
   commentId: M:Lachee.Discord.Control.UnityLogger.Trace(System.String,System.Object[])
-  name.vb: Trace(String, Object())
-  fullName: Lachee.Discord.Control.UnityLogger.Trace(System.String, System.Object[])
-  fullName.vb: Lachee.Discord.Control.UnityLogger.Trace(System.String, System.Object())
-  nameWithType: UnityLogger.Trace(String, Object[])
-  nameWithType.vb: UnityLogger.Trace(String, Object())
+  name.vb: Trace(String, ParamArray Object())
+  fullName: Lachee.Discord.Control.UnityLogger.Trace(string, params object[])
+  fullName.vb: Lachee.Discord.Control.UnityLogger.Trace(String, ParamArray Object())
+  nameWithType: UnityLogger.Trace(string, params object[])
+  nameWithType.vb: UnityLogger.Trace(String, ParamArray Object())
 - uid: Lachee.Discord.Control.UnityLogger.Trace*
   name: Trace
   href: api/Lachee.Discord.Control.UnityLogger.html#Lachee_Discord_Control_UnityLogger_Trace_
@@ -343,14 +352,14 @@ references:
   fullName: Lachee.Discord.Control.UnityLogger.Trace
   nameWithType: UnityLogger.Trace
 - uid: Lachee.Discord.Control.UnityLogger.Warning(System.String,System.Object[])
-  name: Warning(String, Object[])
+  name: Warning(string, params object[])
   href: api/Lachee.Discord.Control.UnityLogger.html#Lachee_Discord_Control_UnityLogger_Warning_System_String_System_Object___
   commentId: M:Lachee.Discord.Control.UnityLogger.Warning(System.String,System.Object[])
-  name.vb: Warning(String, Object())
-  fullName: Lachee.Discord.Control.UnityLogger.Warning(System.String, System.Object[])
-  fullName.vb: Lachee.Discord.Control.UnityLogger.Warning(System.String, System.Object())
-  nameWithType: UnityLogger.Warning(String, Object[])
-  nameWithType.vb: UnityLogger.Warning(String, Object())
+  name.vb: Warning(String, ParamArray Object())
+  fullName: Lachee.Discord.Control.UnityLogger.Warning(string, params object[])
+  fullName.vb: Lachee.Discord.Control.UnityLogger.Warning(String, ParamArray Object())
+  nameWithType: UnityLogger.Warning(string, params object[])
+  nameWithType.vb: UnityLogger.Warning(String, ParamArray Object())
 - uid: Lachee.Discord.Control.UnityLogger.Warning*
   name: Warning
   href: api/Lachee.Discord.Control.UnityLogger.html#Lachee_Discord_Control_UnityLogger_Warning_
@@ -448,38 +457,6 @@ references:
   commentId: T:Lachee.Discord.DiscordManager
   fullName: Lachee.Discord.DiscordManager
   nameWithType: DiscordManager
-- uid: Lachee.Discord.DiscordManager.applicationID
-  name: applicationID
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_applicationID
-  commentId: F:Lachee.Discord.DiscordManager.applicationID
-  fullName: Lachee.Discord.DiscordManager.applicationID
-  nameWithType: DiscordManager.applicationID
-- uid: Lachee.Discord.DiscordManager.client
-  name: client
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_client
-  commentId: P:Lachee.Discord.DiscordManager.client
-  fullName: Lachee.Discord.DiscordManager.client
-  nameWithType: DiscordManager.client
-- uid: Lachee.Discord.DiscordManager.client*
-  name: client
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_client_
-  commentId: Overload:Lachee.Discord.DiscordManager.client
-  isSpec: "True"
-  fullName: Lachee.Discord.DiscordManager.client
-  nameWithType: DiscordManager.client
-- uid: Lachee.Discord.DiscordManager.current
-  name: current
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_current
-  commentId: P:Lachee.Discord.DiscordManager.current
-  fullName: Lachee.Discord.DiscordManager.current
-  nameWithType: DiscordManager.current
-- uid: Lachee.Discord.DiscordManager.current*
-  name: current
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_current_
-  commentId: Overload:Lachee.Discord.DiscordManager.current
-  isSpec: "True"
-  fullName: Lachee.Discord.DiscordManager.current
-  nameWithType: DiscordManager.current
 - uid: Lachee.Discord.DiscordManager.CurrentPresence
   name: CurrentPresence
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_CurrentPresence
@@ -551,31 +528,6 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.DiscordManager.Initialize
   nameWithType: DiscordManager.Initialize
-- uid: Lachee.Discord.DiscordManager.isInitialized
-  name: isInitialized
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_isInitialized
-  commentId: P:Lachee.Discord.DiscordManager.isInitialized
-  fullName: Lachee.Discord.DiscordManager.isInitialized
-  nameWithType: DiscordManager.isInitialized
-- uid: Lachee.Discord.DiscordManager.isInitialized*
-  name: isInitialized
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_isInitialized_
-  commentId: Overload:Lachee.Discord.DiscordManager.isInitialized
-  isSpec: "True"
-  fullName: Lachee.Discord.DiscordManager.isInitialized
-  nameWithType: DiscordManager.isInitialized
-- uid: Lachee.Discord.DiscordManager.logFile
-  name: logFile
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_logFile
-  commentId: F:Lachee.Discord.DiscordManager.logFile
-  fullName: Lachee.Discord.DiscordManager.logFile
-  nameWithType: DiscordManager.logFile
-- uid: Lachee.Discord.DiscordManager.logLevel
-  name: logLevel
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_logLevel
-  commentId: F:Lachee.Discord.DiscordManager.logLevel
-  fullName: Lachee.Discord.DiscordManager.logLevel
-  nameWithType: DiscordManager.logLevel
 - uid: Lachee.Discord.DiscordManager.OnClose
   name: OnClose
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_OnClose
@@ -714,12 +666,6 @@ references:
   commentId: F:Lachee.Discord.DiscordManager.Pipe.Pipe9
   fullName: Lachee.Discord.DiscordManager.Pipe.Pipe9
   nameWithType: DiscordManager.Pipe.Pipe9
-- uid: Lachee.Discord.DiscordManager.registerUriScheme
-  name: registerUriScheme
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_registerUriScheme
-  commentId: F:Lachee.Discord.DiscordManager.registerUriScheme
-  fullName: Lachee.Discord.DiscordManager.registerUriScheme
-  nameWithType: DiscordManager.registerUriScheme
 - uid: Lachee.Discord.DiscordManager.ResetPresence
   name: ResetPresence()
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_ResetPresence
@@ -734,11 +680,14 @@ references:
   fullName: Lachee.Discord.DiscordManager.ResetPresence
   nameWithType: DiscordManager.ResetPresence
 - uid: Lachee.Discord.DiscordManager.Respond(JoinRequestMessage,System.Boolean)
-  name: Respond(JoinRequestMessage, Boolean)
+  name: Respond(JoinRequestMessage, bool)
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_Respond_JoinRequestMessage_System_Boolean_
   commentId: M:Lachee.Discord.DiscordManager.Respond(JoinRequestMessage,System.Boolean)
-  fullName: Lachee.Discord.DiscordManager.Respond(JoinRequestMessage, System.Boolean)
-  nameWithType: DiscordManager.Respond(JoinRequestMessage, Boolean)
+  name.vb: Respond(JoinRequestMessage, Boolean)
+  fullName: Lachee.Discord.DiscordManager.Respond(JoinRequestMessage, bool)
+  fullName.vb: Lachee.Discord.DiscordManager.Respond(JoinRequestMessage, Boolean)
+  nameWithType: DiscordManager.Respond(JoinRequestMessage, bool)
+  nameWithType.vb: DiscordManager.Respond(JoinRequestMessage, Boolean)
 - uid: Lachee.Discord.DiscordManager.Respond*
   name: Respond
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_Respond_
@@ -772,18 +721,6 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.DiscordManager.SetSubscription
   nameWithType: DiscordManager.SetSubscription
-- uid: Lachee.Discord.DiscordManager.steamID
-  name: steamID
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_steamID
-  commentId: F:Lachee.Discord.DiscordManager.steamID
-  fullName: Lachee.Discord.DiscordManager.steamID
-  nameWithType: DiscordManager.steamID
-- uid: Lachee.Discord.DiscordManager.targetPipe
-  name: targetPipe
-  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_targetPipe
-  commentId: F:Lachee.Discord.DiscordManager.targetPipe
-  fullName: Lachee.Discord.DiscordManager.targetPipe
-  nameWithType: DiscordManager.targetPipe
 - uid: Lachee.Discord.DiscordManager.UpdateClearTime(Lachee.Discord.Timestamp)
   name: UpdateClearTime(Timestamp)
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_UpdateClearTime_Lachee_Discord_Timestamp_
@@ -798,11 +735,14 @@ references:
   fullName: Lachee.Discord.DiscordManager.UpdateClearTime
   nameWithType: DiscordManager.UpdateClearTime
 - uid: Lachee.Discord.DiscordManager.UpdateDetails(System.String)
-  name: UpdateDetails(String)
+  name: UpdateDetails(string)
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_UpdateDetails_System_String_
   commentId: M:Lachee.Discord.DiscordManager.UpdateDetails(System.String)
-  fullName: Lachee.Discord.DiscordManager.UpdateDetails(System.String)
-  nameWithType: DiscordManager.UpdateDetails(String)
+  name.vb: UpdateDetails(String)
+  fullName: Lachee.Discord.DiscordManager.UpdateDetails(string)
+  fullName.vb: Lachee.Discord.DiscordManager.UpdateDetails(String)
+  nameWithType: DiscordManager.UpdateDetails(string)
+  nameWithType.vb: DiscordManager.UpdateDetails(String)
 - uid: Lachee.Discord.DiscordManager.UpdateDetails*
   name: UpdateDetails
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_UpdateDetails_
@@ -856,11 +796,14 @@ references:
   fullName: Lachee.Discord.DiscordManager.UpdateParty
   nameWithType: DiscordManager.UpdateParty
 - uid: Lachee.Discord.DiscordManager.UpdatePartySize(System.Int32,System.Int32)
-  name: UpdatePartySize(Int32, Int32)
+  name: UpdatePartySize(int, int)
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_UpdatePartySize_System_Int32_System_Int32_
   commentId: M:Lachee.Discord.DiscordManager.UpdatePartySize(System.Int32,System.Int32)
-  fullName: Lachee.Discord.DiscordManager.UpdatePartySize(System.Int32, System.Int32)
-  nameWithType: DiscordManager.UpdatePartySize(Int32, Int32)
+  name.vb: UpdatePartySize(Integer, Integer)
+  fullName: Lachee.Discord.DiscordManager.UpdatePartySize(int, int)
+  fullName.vb: Lachee.Discord.DiscordManager.UpdatePartySize(Integer, Integer)
+  nameWithType: DiscordManager.UpdatePartySize(int, int)
+  nameWithType.vb: DiscordManager.UpdatePartySize(Integer, Integer)
 - uid: Lachee.Discord.DiscordManager.UpdatePartySize*
   name: UpdatePartySize
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_UpdatePartySize_
@@ -914,11 +857,14 @@ references:
   fullName: Lachee.Discord.DiscordManager.UpdateStartTime
   nameWithType: DiscordManager.UpdateStartTime
 - uid: Lachee.Discord.DiscordManager.UpdateState(System.String)
-  name: UpdateState(String)
+  name: UpdateState(string)
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_UpdateState_System_String_
   commentId: M:Lachee.Discord.DiscordManager.UpdateState(System.String)
-  fullName: Lachee.Discord.DiscordManager.UpdateState(System.String)
-  nameWithType: DiscordManager.UpdateState(String)
+  name.vb: UpdateState(String)
+  fullName: Lachee.Discord.DiscordManager.UpdateState(string)
+  fullName.vb: Lachee.Discord.DiscordManager.UpdateState(String)
+  nameWithType: DiscordManager.UpdateState(string)
+  nameWithType.vb: DiscordManager.UpdateState(String)
 - uid: Lachee.Discord.DiscordManager.UpdateState*
   name: UpdateState
   href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_UpdateState_
@@ -926,6 +872,81 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.DiscordManager.UpdateState
   nameWithType: DiscordManager.UpdateState
+- uid: Lachee.Discord.DiscordManager.applicationID
+  name: applicationID
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_applicationID
+  commentId: F:Lachee.Discord.DiscordManager.applicationID
+  fullName: Lachee.Discord.DiscordManager.applicationID
+  nameWithType: DiscordManager.applicationID
+- uid: Lachee.Discord.DiscordManager.client
+  name: client
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_client
+  commentId: P:Lachee.Discord.DiscordManager.client
+  fullName: Lachee.Discord.DiscordManager.client
+  nameWithType: DiscordManager.client
+- uid: Lachee.Discord.DiscordManager.client*
+  name: client
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_client_
+  commentId: Overload:Lachee.Discord.DiscordManager.client
+  isSpec: "True"
+  fullName: Lachee.Discord.DiscordManager.client
+  nameWithType: DiscordManager.client
+- uid: Lachee.Discord.DiscordManager.current
+  name: current
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_current
+  commentId: P:Lachee.Discord.DiscordManager.current
+  fullName: Lachee.Discord.DiscordManager.current
+  nameWithType: DiscordManager.current
+- uid: Lachee.Discord.DiscordManager.current*
+  name: current
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_current_
+  commentId: Overload:Lachee.Discord.DiscordManager.current
+  isSpec: "True"
+  fullName: Lachee.Discord.DiscordManager.current
+  nameWithType: DiscordManager.current
+- uid: Lachee.Discord.DiscordManager.isInitialized
+  name: isInitialized
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_isInitialized
+  commentId: P:Lachee.Discord.DiscordManager.isInitialized
+  fullName: Lachee.Discord.DiscordManager.isInitialized
+  nameWithType: DiscordManager.isInitialized
+- uid: Lachee.Discord.DiscordManager.isInitialized*
+  name: isInitialized
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_isInitialized_
+  commentId: Overload:Lachee.Discord.DiscordManager.isInitialized
+  isSpec: "True"
+  fullName: Lachee.Discord.DiscordManager.isInitialized
+  nameWithType: DiscordManager.isInitialized
+- uid: Lachee.Discord.DiscordManager.logFile
+  name: logFile
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_logFile
+  commentId: F:Lachee.Discord.DiscordManager.logFile
+  fullName: Lachee.Discord.DiscordManager.logFile
+  nameWithType: DiscordManager.logFile
+- uid: Lachee.Discord.DiscordManager.logLevel
+  name: logLevel
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_logLevel
+  commentId: F:Lachee.Discord.DiscordManager.logLevel
+  fullName: Lachee.Discord.DiscordManager.logLevel
+  nameWithType: DiscordManager.logLevel
+- uid: Lachee.Discord.DiscordManager.registerUriScheme
+  name: registerUriScheme
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_registerUriScheme
+  commentId: F:Lachee.Discord.DiscordManager.registerUriScheme
+  fullName: Lachee.Discord.DiscordManager.registerUriScheme
+  nameWithType: DiscordManager.registerUriScheme
+- uid: Lachee.Discord.DiscordManager.steamID
+  name: steamID
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_steamID
+  commentId: F:Lachee.Discord.DiscordManager.steamID
+  fullName: Lachee.Discord.DiscordManager.steamID
+  nameWithType: DiscordManager.steamID
+- uid: Lachee.Discord.DiscordManager.targetPipe
+  name: targetPipe
+  href: api/Lachee.Discord.DiscordManager.html#Lachee_Discord_DiscordManager_targetPipe
+  commentId: F:Lachee.Discord.DiscordManager.targetPipe
+  fullName: Lachee.Discord.DiscordManager.targetPipe
+  nameWithType: DiscordManager.targetPipe
 - uid: Lachee.Discord.DiscordParty
   name: DiscordParty
   href: api/Lachee.Discord.DiscordParty.html
@@ -957,7 +978,7 @@ references:
   fullName: Lachee.Discord.DiscordUserExtension
   nameWithType: DiscordUserExtension
 - uid: Lachee.Discord.DiscordUserExtension.GetAvatar(DiscordRPC.User,Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  name: GetAvatar(DiscordRPC.User, DiscordAvatarSize, User.AvatarDownloadCallback)
+  name: GetAvatar(User, DiscordAvatarSize, AvatarDownloadCallback)
   href: api/Lachee.Discord.DiscordUserExtension.html#Lachee_Discord_DiscordUserExtension_GetAvatar_DiscordRPC_User_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
   commentId: M:Lachee.Discord.DiscordUserExtension.GetAvatar(DiscordRPC.User,Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
   fullName: Lachee.Discord.DiscordUserExtension.GetAvatar(DiscordRPC.User, Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
@@ -970,7 +991,7 @@ references:
   fullName: Lachee.Discord.DiscordUserExtension.GetAvatar
   nameWithType: DiscordUserExtension.GetAvatar
 - uid: Lachee.Discord.DiscordUserExtension.GetAvatarCoroutine(DiscordRPC.User,Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  name: GetAvatarCoroutine(DiscordRPC.User, DiscordAvatarSize, User.AvatarDownloadCallback)
+  name: GetAvatarCoroutine(User, DiscordAvatarSize, AvatarDownloadCallback)
   href: api/Lachee.Discord.DiscordUserExtension.html#Lachee_Discord_DiscordUserExtension_GetAvatarCoroutine_DiscordRPC_User_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
   commentId: M:Lachee.Discord.DiscordUserExtension.GetAvatarCoroutine(DiscordRPC.User,Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
   fullName: Lachee.Discord.DiscordUserExtension.GetAvatarCoroutine(DiscordRPC.User, Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
@@ -983,7 +1004,7 @@ references:
   fullName: Lachee.Discord.DiscordUserExtension.GetAvatarCoroutine
   nameWithType: DiscordUserExtension.GetAvatarCoroutine
 - uid: Lachee.Discord.DiscordUserExtension.GetDefaultAvatarCoroutine(DiscordRPC.User,Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  name: GetDefaultAvatarCoroutine(DiscordRPC.User, DiscordAvatarSize, User.AvatarDownloadCallback)
+  name: GetDefaultAvatarCoroutine(User, DiscordAvatarSize, AvatarDownloadCallback)
   href: api/Lachee.Discord.DiscordUserExtension.html#Lachee_Discord_DiscordUserExtension_GetDefaultAvatarCoroutine_DiscordRPC_User_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
   commentId: M:Lachee.Discord.DiscordUserExtension.GetDefaultAvatarCoroutine(DiscordRPC.User,Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
   fullName: Lachee.Discord.DiscordUserExtension.GetDefaultAvatarCoroutine(DiscordRPC.User, Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
@@ -1007,12 +1028,15 @@ references:
   commentId: T:Lachee.Discord.Editor.SerializedPropertyExtensions
   fullName: Lachee.Discord.Editor.SerializedPropertyExtensions
   nameWithType: SerializedPropertyExtensions
-- uid: Lachee.Discord.Editor.SerializedPropertyExtensions.GetFieldInfoFromPath(System.Type,System.String,BindingFlags)
-  name: GetFieldInfoFromPath(Type, String, BindingFlags)
-  href: api/Lachee.Discord.Editor.SerializedPropertyExtensions.html#Lachee_Discord_Editor_SerializedPropertyExtensions_GetFieldInfoFromPath_System_Type_System_String_BindingFlags_
-  commentId: M:Lachee.Discord.Editor.SerializedPropertyExtensions.GetFieldInfoFromPath(System.Type,System.String,BindingFlags)
-  fullName: Lachee.Discord.Editor.SerializedPropertyExtensions.GetFieldInfoFromPath(System.Type, System.String, BindingFlags)
-  nameWithType: SerializedPropertyExtensions.GetFieldInfoFromPath(Type, String, BindingFlags)
+- uid: Lachee.Discord.Editor.SerializedPropertyExtensions.GetFieldInfoFromPath(System.Type,System.String,System.Reflection.BindingFlags)
+  name: GetFieldInfoFromPath(Type, string, BindingFlags)
+  href: api/Lachee.Discord.Editor.SerializedPropertyExtensions.html#Lachee_Discord_Editor_SerializedPropertyExtensions_GetFieldInfoFromPath_System_Type_System_String_System_Reflection_BindingFlags_
+  commentId: M:Lachee.Discord.Editor.SerializedPropertyExtensions.GetFieldInfoFromPath(System.Type,System.String,System.Reflection.BindingFlags)
+  name.vb: GetFieldInfoFromPath(Type, String, BindingFlags)
+  fullName: Lachee.Discord.Editor.SerializedPropertyExtensions.GetFieldInfoFromPath(System.Type, string, System.Reflection.BindingFlags)
+  fullName.vb: Lachee.Discord.Editor.SerializedPropertyExtensions.GetFieldInfoFromPath(System.Type, String, System.Reflection.BindingFlags)
+  nameWithType: SerializedPropertyExtensions.GetFieldInfoFromPath(Type, string, BindingFlags)
+  nameWithType.vb: SerializedPropertyExtensions.GetFieldInfoFromPath(Type, String, BindingFlags)
 - uid: Lachee.Discord.Editor.SerializedPropertyExtensions.GetFieldInfoFromPath*
   name: GetFieldInfoFromPath
   href: api/Lachee.Discord.Editor.SerializedPropertyExtensions.html#Lachee_Discord_Editor_SerializedPropertyExtensions_GetFieldInfoFromPath_
@@ -1059,12 +1083,15 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Editor.SerializedPropertyExtensions.GetSerializedValue
   nameWithType: SerializedPropertyExtensions.GetSerializedValue
-- uid: Lachee.Discord.Editor.SerializedPropertyExtensions.GetValueFromPath(System.Type,System.Object,System.String,BindingFlags)
-  name: GetValueFromPath(Type, Object, String, BindingFlags)
-  href: api/Lachee.Discord.Editor.SerializedPropertyExtensions.html#Lachee_Discord_Editor_SerializedPropertyExtensions_GetValueFromPath_System_Type_System_Object_System_String_BindingFlags_
-  commentId: M:Lachee.Discord.Editor.SerializedPropertyExtensions.GetValueFromPath(System.Type,System.Object,System.String,BindingFlags)
-  fullName: Lachee.Discord.Editor.SerializedPropertyExtensions.GetValueFromPath(System.Type, System.Object, System.String, BindingFlags)
-  nameWithType: SerializedPropertyExtensions.GetValueFromPath(Type, Object, String, BindingFlags)
+- uid: Lachee.Discord.Editor.SerializedPropertyExtensions.GetValueFromPath(System.Type,System.Object,System.String,System.Reflection.BindingFlags)
+  name: GetValueFromPath(Type, object, string, BindingFlags)
+  href: api/Lachee.Discord.Editor.SerializedPropertyExtensions.html#Lachee_Discord_Editor_SerializedPropertyExtensions_GetValueFromPath_System_Type_System_Object_System_String_System_Reflection_BindingFlags_
+  commentId: M:Lachee.Discord.Editor.SerializedPropertyExtensions.GetValueFromPath(System.Type,System.Object,System.String,System.Reflection.BindingFlags)
+  name.vb: GetValueFromPath(Type, Object, String, BindingFlags)
+  fullName: Lachee.Discord.Editor.SerializedPropertyExtensions.GetValueFromPath(System.Type, object, string, System.Reflection.BindingFlags)
+  fullName.vb: Lachee.Discord.Editor.SerializedPropertyExtensions.GetValueFromPath(System.Type, Object, String, System.Reflection.BindingFlags)
+  nameWithType: SerializedPropertyExtensions.GetValueFromPath(Type, object, string, BindingFlags)
+  nameWithType.vb: SerializedPropertyExtensions.GetValueFromPath(Type, Object, String, BindingFlags)
 - uid: Lachee.Discord.Editor.SerializedPropertyExtensions.GetValueFromPath*
   name: GetValueFromPath
   href: api/Lachee.Discord.Editor.SerializedPropertyExtensions.html#Lachee_Discord_Editor_SerializedPropertyExtensions_GetValueFromPath_
@@ -1122,7 +1149,7 @@ references:
   fullName: Lachee.Discord.EventExtension.ToDiscordRPC
   nameWithType: EventExtension.ToDiscordRPC
 - uid: Lachee.Discord.EventExtension.ToUnity(DiscordRPC.EventType)
-  name: ToUnity(DiscordRPC.EventType)
+  name: ToUnity(EventType)
   href: api/Lachee.Discord.EventExtension.html#Lachee_Discord_EventExtension_ToUnity_DiscordRPC_EventType_
   commentId: M:Lachee.Discord.EventExtension.ToUnity(DiscordRPC.EventType)
   fullName: Lachee.Discord.EventExtension.ToUnity(DiscordRPC.EventType)
@@ -1325,27 +1352,39 @@ references:
   name: Party()
   href: api/Lachee.Discord.Party.html#Lachee_Discord_Party__ctor
   commentId: M:Lachee.Discord.Party.#ctor
+  name.vb: New()
   fullName: Lachee.Discord.Party.Party()
+  fullName.vb: Lachee.Discord.Party.New()
   nameWithType: Party.Party()
+  nameWithType.vb: Party.New()
 - uid: Lachee.Discord.Party.#ctor(DiscordRPC.Party)
-  name: Party(DiscordRPC.Party)
+  name: Party(Party)
   href: api/Lachee.Discord.Party.html#Lachee_Discord_Party__ctor_DiscordRPC_Party_
   commentId: M:Lachee.Discord.Party.#ctor(DiscordRPC.Party)
+  name.vb: New(Party)
   fullName: Lachee.Discord.Party.Party(DiscordRPC.Party)
+  fullName.vb: Lachee.Discord.Party.New(DiscordRPC.Party)
   nameWithType: Party.Party(DiscordRPC.Party)
+  nameWithType.vb: Party.New(DiscordRPC.Party)
 - uid: Lachee.Discord.Party.#ctor(System.String,System.Int32,System.Int32)
-  name: Party(String, Int32, Int32)
+  name: Party(string, int, int)
   href: api/Lachee.Discord.Party.html#Lachee_Discord_Party__ctor_System_String_System_Int32_System_Int32_
   commentId: M:Lachee.Discord.Party.#ctor(System.String,System.Int32,System.Int32)
-  fullName: Lachee.Discord.Party.Party(System.String, System.Int32, System.Int32)
-  nameWithType: Party.Party(String, Int32, Int32)
+  name.vb: New(String, Integer, Integer)
+  fullName: Lachee.Discord.Party.Party(string, int, int)
+  fullName.vb: Lachee.Discord.Party.New(String, Integer, Integer)
+  nameWithType: Party.Party(string, int, int)
+  nameWithType.vb: Party.New(String, Integer, Integer)
 - uid: Lachee.Discord.Party.#ctor*
   name: Party
   href: api/Lachee.Discord.Party.html#Lachee_Discord_Party__ctor_
   commentId: Overload:Lachee.Discord.Party.#ctor
   isSpec: "True"
+  name.vb: New
   fullName: Lachee.Discord.Party.Party
+  fullName.vb: Lachee.Discord.Party.New
   nameWithType: Party.Party
+  nameWithType.vb: Party.New
 - uid: Lachee.Discord.Party.GenerateRandomIdentifer
   name: GenerateRandomIdentifer()
   href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_GenerateRandomIdentifer
@@ -1359,12 +1398,6 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Party.GenerateRandomIdentifer
   nameWithType: Party.GenerateRandomIdentifer
-- uid: Lachee.Discord.Party.identifer
-  name: identifer
-  href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_identifer
-  commentId: F:Lachee.Discord.Party.identifer
-  fullName: Lachee.Discord.Party.identifer
-  nameWithType: Party.identifer
 - uid: Lachee.Discord.Party.IsEmpty
   name: IsEmpty()
   href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_IsEmpty
@@ -1378,18 +1411,6 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Party.IsEmpty
   nameWithType: Party.IsEmpty
-- uid: Lachee.Discord.Party.maxSize
-  name: maxSize
-  href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_maxSize
-  commentId: F:Lachee.Discord.Party.maxSize
-  fullName: Lachee.Discord.Party.maxSize
-  nameWithType: Party.maxSize
-- uid: Lachee.Discord.Party.size
-  name: size
-  href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_size
-  commentId: F:Lachee.Discord.Party.size
-  fullName: Lachee.Discord.Party.size
-  nameWithType: Party.size
 - uid: Lachee.Discord.Party.ToRichParty
   name: ToRichParty()
   href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_ToRichParty
@@ -1403,6 +1424,24 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Party.ToRichParty
   nameWithType: Party.ToRichParty
+- uid: Lachee.Discord.Party.identifer
+  name: identifer
+  href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_identifer
+  commentId: F:Lachee.Discord.Party.identifer
+  fullName: Lachee.Discord.Party.identifer
+  nameWithType: Party.identifer
+- uid: Lachee.Discord.Party.maxSize
+  name: maxSize
+  href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_maxSize
+  commentId: F:Lachee.Discord.Party.maxSize
+  fullName: Lachee.Discord.Party.maxSize
+  nameWithType: Party.maxSize
+- uid: Lachee.Discord.Party.size
+  name: size
+  href: api/Lachee.Discord.Party.html#Lachee_Discord_Party_size
+  commentId: F:Lachee.Discord.Party.size
+  fullName: Lachee.Discord.Party.size
+  nameWithType: Party.size
 - uid: Lachee.Discord.Presence
   name: Presence
   href: api/Lachee.Discord.Presence.html
@@ -1413,27 +1452,52 @@ references:
   name: Presence()
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence__ctor
   commentId: M:Lachee.Discord.Presence.#ctor
+  name.vb: New()
   fullName: Lachee.Discord.Presence.Presence()
+  fullName.vb: Lachee.Discord.Presence.New()
   nameWithType: Presence.Presence()
+  nameWithType.vb: Presence.New()
 - uid: Lachee.Discord.Presence.#ctor(DiscordRPC.BaseRichPresence)
-  name: Presence(DiscordRPC.BaseRichPresence)
+  name: Presence(BaseRichPresence)
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence__ctor_DiscordRPC_BaseRichPresence_
   commentId: M:Lachee.Discord.Presence.#ctor(DiscordRPC.BaseRichPresence)
+  name.vb: New(BaseRichPresence)
   fullName: Lachee.Discord.Presence.Presence(DiscordRPC.BaseRichPresence)
+  fullName.vb: Lachee.Discord.Presence.New(DiscordRPC.BaseRichPresence)
   nameWithType: Presence.Presence(DiscordRPC.BaseRichPresence)
+  nameWithType.vb: Presence.New(DiscordRPC.BaseRichPresence)
 - uid: Lachee.Discord.Presence.#ctor(DiscordRPC.RichPresence)
-  name: Presence(DiscordRPC.RichPresence)
+  name: Presence(RichPresence)
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence__ctor_DiscordRPC_RichPresence_
   commentId: M:Lachee.Discord.Presence.#ctor(DiscordRPC.RichPresence)
+  name.vb: New(RichPresence)
   fullName: Lachee.Discord.Presence.Presence(DiscordRPC.RichPresence)
+  fullName.vb: Lachee.Discord.Presence.New(DiscordRPC.RichPresence)
   nameWithType: Presence.Presence(DiscordRPC.RichPresence)
+  nameWithType.vb: Presence.New(DiscordRPC.RichPresence)
 - uid: Lachee.Discord.Presence.#ctor*
   name: Presence
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence__ctor_
   commentId: Overload:Lachee.Discord.Presence.#ctor
   isSpec: "True"
+  name.vb: New
   fullName: Lachee.Discord.Presence.Presence
+  fullName.vb: Lachee.Discord.Presence.New
   nameWithType: Presence.Presence
+  nameWithType.vb: Presence.New
+- uid: Lachee.Discord.Presence.ToRichPresence
+  name: ToRichPresence()
+  href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_ToRichPresence
+  commentId: M:Lachee.Discord.Presence.ToRichPresence
+  fullName: Lachee.Discord.Presence.ToRichPresence()
+  nameWithType: Presence.ToRichPresence()
+- uid: Lachee.Discord.Presence.ToRichPresence*
+  name: ToRichPresence
+  href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_ToRichPresence_
+  commentId: Overload:Lachee.Discord.Presence.ToRichPresence
+  isSpec: "True"
+  fullName: Lachee.Discord.Presence.ToRichPresence
+  nameWithType: Presence.ToRichPresence
 - uid: Lachee.Discord.Presence.buttons
   name: buttons
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_buttons
@@ -1459,33 +1523,33 @@ references:
   fullName: Lachee.Discord.Presence.largeAsset
   nameWithType: Presence.largeAsset
 - uid: Lachee.Discord.Presence.op_Explicit(DiscordRPC.RichPresence)~Lachee.Discord.Presence
-  name: Explicit(DiscordRPC.RichPresence to Presence)
+  name: explicit operator Presence(RichPresence)
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_op_Explicit_DiscordRPC_RichPresence__Lachee_Discord_Presence
   commentId: M:Lachee.Discord.Presence.op_Explicit(DiscordRPC.RichPresence)~Lachee.Discord.Presence
-  name.vb: Narrowing(DiscordRPC.RichPresence to Presence)
-  fullName: Lachee.Discord.Presence.Explicit(DiscordRPC.RichPresence to Lachee.Discord.Presence)
-  fullName.vb: Lachee.Discord.Presence.Narrowing(DiscordRPC.RichPresence to Lachee.Discord.Presence)
-  nameWithType: Presence.Explicit(DiscordRPC.RichPresence to Presence)
-  nameWithType.vb: Presence.Narrowing(DiscordRPC.RichPresence to Presence)
+  name.vb: CType(RichPresence)
+  fullName: Lachee.Discord.Presence.explicit operator Lachee.Discord.Presence(DiscordRPC.RichPresence)
+  fullName.vb: Lachee.Discord.Presence.CType(DiscordRPC.RichPresence)
+  nameWithType: Presence.explicit operator Presence(DiscordRPC.RichPresence)
+  nameWithType.vb: Presence.CType(DiscordRPC.RichPresence)
 - uid: Lachee.Discord.Presence.op_Explicit(Lachee.Discord.Presence)~DiscordRPC.RichPresence
-  name: Explicit(Presence to DiscordRPC.RichPresence)
+  name: explicit operator RichPresence(Presence)
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_op_Explicit_Lachee_Discord_Presence__DiscordRPC_RichPresence
   commentId: M:Lachee.Discord.Presence.op_Explicit(Lachee.Discord.Presence)~DiscordRPC.RichPresence
-  name.vb: Narrowing(Presence to DiscordRPC.RichPresence)
-  fullName: Lachee.Discord.Presence.Explicit(Lachee.Discord.Presence to DiscordRPC.RichPresence)
-  fullName.vb: Lachee.Discord.Presence.Narrowing(Lachee.Discord.Presence to DiscordRPC.RichPresence)
-  nameWithType: Presence.Explicit(Presence to DiscordRPC.RichPresence)
-  nameWithType.vb: Presence.Narrowing(Presence to DiscordRPC.RichPresence)
+  name.vb: CType(Presence)
+  fullName: Lachee.Discord.Presence.explicit operator DiscordRPC.RichPresence(Lachee.Discord.Presence)
+  fullName.vb: Lachee.Discord.Presence.CType(Lachee.Discord.Presence)
+  nameWithType: Presence.explicit operator DiscordRPC.RichPresence(Presence)
+  nameWithType.vb: Presence.CType(Presence)
 - uid: Lachee.Discord.Presence.op_Explicit*
-  name: Explicit
+  name: explicit operator
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_op_Explicit_
   commentId: Overload:Lachee.Discord.Presence.op_Explicit
   isSpec: "True"
-  name.vb: Narrowing
-  fullName: Lachee.Discord.Presence.Explicit
-  fullName.vb: Lachee.Discord.Presence.Narrowing
-  nameWithType: Presence.Explicit
-  nameWithType.vb: Presence.Narrowing
+  name.vb: CType
+  fullName: Lachee.Discord.Presence.explicit operator
+  fullName.vb: Lachee.Discord.Presence.CType
+  nameWithType: Presence.explicit operator
+  nameWithType.vb: Presence.CType
 - uid: Lachee.Discord.Presence.party
   name: party
   href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_party
@@ -1516,19 +1580,6 @@ references:
   commentId: F:Lachee.Discord.Presence.state
   fullName: Lachee.Discord.Presence.state
   nameWithType: Presence.state
-- uid: Lachee.Discord.Presence.ToRichPresence
-  name: ToRichPresence()
-  href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_ToRichPresence
-  commentId: M:Lachee.Discord.Presence.ToRichPresence
-  fullName: Lachee.Discord.Presence.ToRichPresence()
-  nameWithType: Presence.ToRichPresence()
-- uid: Lachee.Discord.Presence.ToRichPresence*
-  name: ToRichPresence
-  href: api/Lachee.Discord.Presence.html#Lachee_Discord_Presence_ToRichPresence_
-  commentId: Overload:Lachee.Discord.Presence.ToRichPresence
-  isSpec: "True"
-  fullName: Lachee.Discord.Presence.ToRichPresence
-  nameWithType: Presence.ToRichPresence
 - uid: Lachee.Discord.Secrets
   name: Secrets
   href: api/Lachee.Discord.Secrets.html
@@ -1536,18 +1587,24 @@ references:
   fullName: Lachee.Discord.Secrets
   nameWithType: Secrets
 - uid: Lachee.Discord.Secrets.#ctor(DiscordRPC.Secrets)
-  name: Secrets(DiscordRPC.Secrets)
+  name: Secrets(Secrets)
   href: api/Lachee.Discord.Secrets.html#Lachee_Discord_Secrets__ctor_DiscordRPC_Secrets_
   commentId: M:Lachee.Discord.Secrets.#ctor(DiscordRPC.Secrets)
+  name.vb: New(Secrets)
   fullName: Lachee.Discord.Secrets.Secrets(DiscordRPC.Secrets)
+  fullName.vb: Lachee.Discord.Secrets.New(DiscordRPC.Secrets)
   nameWithType: Secrets.Secrets(DiscordRPC.Secrets)
+  nameWithType.vb: Secrets.New(DiscordRPC.Secrets)
 - uid: Lachee.Discord.Secrets.#ctor*
   name: Secrets
   href: api/Lachee.Discord.Secrets.html#Lachee_Discord_Secrets__ctor_
   commentId: Overload:Lachee.Discord.Secrets.#ctor
   isSpec: "True"
+  name.vb: New
   fullName: Lachee.Discord.Secrets.Secrets
+  fullName.vb: Lachee.Discord.Secrets.New
   nameWithType: Secrets.Secrets
+  nameWithType.vb: Secrets.New
 - uid: Lachee.Discord.Secrets.IsEmpty
   name: IsEmpty()
   href: api/Lachee.Discord.Secrets.html#Lachee_Discord_Secrets_IsEmpty
@@ -1561,18 +1618,6 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Secrets.IsEmpty
   nameWithType: Secrets.IsEmpty
-- uid: Lachee.Discord.Secrets.joinSecret
-  name: joinSecret
-  href: api/Lachee.Discord.Secrets.html#Lachee_Discord_Secrets_joinSecret
-  commentId: F:Lachee.Discord.Secrets.joinSecret
-  fullName: Lachee.Discord.Secrets.joinSecret
-  nameWithType: Secrets.joinSecret
-- uid: Lachee.Discord.Secrets.spectateSecret
-  name: spectateSecret
-  href: api/Lachee.Discord.Secrets.html#Lachee_Discord_Secrets_spectateSecret
-  commentId: F:Lachee.Discord.Secrets.spectateSecret
-  fullName: Lachee.Discord.Secrets.spectateSecret
-  nameWithType: Secrets.spectateSecret
 - uid: Lachee.Discord.Secrets.ToRichSecrets
   name: ToRichSecrets()
   href: api/Lachee.Discord.Secrets.html#Lachee_Discord_Secrets_ToRichSecrets
@@ -1586,6 +1631,18 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Secrets.ToRichSecrets
   nameWithType: Secrets.ToRichSecrets
+- uid: Lachee.Discord.Secrets.joinSecret
+  name: joinSecret
+  href: api/Lachee.Discord.Secrets.html#Lachee_Discord_Secrets_joinSecret
+  commentId: F:Lachee.Discord.Secrets.joinSecret
+  fullName: Lachee.Discord.Secrets.joinSecret
+  nameWithType: Secrets.joinSecret
+- uid: Lachee.Discord.Secrets.spectateSecret
+  name: spectateSecret
+  href: api/Lachee.Discord.Secrets.html#Lachee_Discord_Secrets_spectateSecret
+  commentId: F:Lachee.Discord.Secrets.spectateSecret
+  fullName: Lachee.Discord.Secrets.spectateSecret
+  nameWithType: Secrets.spectateSecret
 - uid: Lachee.Discord.Timestamp
   name: Timestamp
   href: api/Lachee.Discord.Timestamp.html
@@ -1596,45 +1653,66 @@ references:
   name: Timestamp()
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp__ctor
   commentId: M:Lachee.Discord.Timestamp.#ctor
+  name.vb: New()
   fullName: Lachee.Discord.Timestamp.Timestamp()
+  fullName.vb: Lachee.Discord.Timestamp.New()
   nameWithType: Timestamp.Timestamp()
-- uid: Lachee.Discord.Timestamp.#ctor(DateTime)
+  nameWithType.vb: Timestamp.New()
+- uid: Lachee.Discord.Timestamp.#ctor(System.DateTime)
   name: Timestamp(DateTime)
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp__ctor_DateTime_
-  commentId: M:Lachee.Discord.Timestamp.#ctor(DateTime)
-  fullName: Lachee.Discord.Timestamp.Timestamp(DateTime)
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp__ctor_System_DateTime_
+  commentId: M:Lachee.Discord.Timestamp.#ctor(System.DateTime)
+  name.vb: New(Date)
+  fullName: Lachee.Discord.Timestamp.Timestamp(System.DateTime)
+  fullName.vb: Lachee.Discord.Timestamp.New(Date)
   nameWithType: Timestamp.Timestamp(DateTime)
+  nameWithType.vb: Timestamp.New(Date)
 - uid: Lachee.Discord.Timestamp.#ctor(System.Int64)
-  name: Timestamp(Int64)
+  name: Timestamp(long)
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp__ctor_System_Int64_
   commentId: M:Lachee.Discord.Timestamp.#ctor(System.Int64)
-  fullName: Lachee.Discord.Timestamp.Timestamp(System.Int64)
-  nameWithType: Timestamp.Timestamp(Int64)
+  name.vb: New(Long)
+  fullName: Lachee.Discord.Timestamp.Timestamp(long)
+  fullName.vb: Lachee.Discord.Timestamp.New(Long)
+  nameWithType: Timestamp.Timestamp(long)
+  nameWithType.vb: Timestamp.New(Long)
 - uid: Lachee.Discord.Timestamp.#ctor(System.Single)
-  name: Timestamp(Single)
+  name: Timestamp(float)
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp__ctor_System_Single_
   commentId: M:Lachee.Discord.Timestamp.#ctor(System.Single)
-  fullName: Lachee.Discord.Timestamp.Timestamp(System.Single)
-  nameWithType: Timestamp.Timestamp(Single)
+  name.vb: New(Single)
+  fullName: Lachee.Discord.Timestamp.Timestamp(float)
+  fullName.vb: Lachee.Discord.Timestamp.New(Single)
+  nameWithType: Timestamp.Timestamp(float)
+  nameWithType.vb: Timestamp.New(Single)
 - uid: Lachee.Discord.Timestamp.#ctor*
   name: Timestamp
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp__ctor_
   commentId: Overload:Lachee.Discord.Timestamp.#ctor
   isSpec: "True"
+  name.vb: New
   fullName: Lachee.Discord.Timestamp.Timestamp
+  fullName.vb: Lachee.Discord.Timestamp.New
   nameWithType: Timestamp.Timestamp
+  nameWithType.vb: Timestamp.New
 - uid: Lachee.Discord.Timestamp.AddHours(System.Int32)
-  name: AddHours(Int32)
+  name: AddHours(int)
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_AddHours_System_Int32_
   commentId: M:Lachee.Discord.Timestamp.AddHours(System.Int32)
-  fullName: Lachee.Discord.Timestamp.AddHours(System.Int32)
-  nameWithType: Timestamp.AddHours(Int32)
+  name.vb: AddHours(Integer)
+  fullName: Lachee.Discord.Timestamp.AddHours(int)
+  fullName.vb: Lachee.Discord.Timestamp.AddHours(Integer)
+  nameWithType: Timestamp.AddHours(int)
+  nameWithType.vb: Timestamp.AddHours(Integer)
 - uid: Lachee.Discord.Timestamp.AddHours(System.Single)
-  name: AddHours(Single)
+  name: AddHours(float)
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_AddHours_System_Single_
   commentId: M:Lachee.Discord.Timestamp.AddHours(System.Single)
-  fullName: Lachee.Discord.Timestamp.AddHours(System.Single)
-  nameWithType: Timestamp.AddHours(Single)
+  name.vb: AddHours(Single)
+  fullName: Lachee.Discord.Timestamp.AddHours(float)
+  fullName.vb: Lachee.Discord.Timestamp.AddHours(Single)
+  nameWithType: Timestamp.AddHours(float)
+  nameWithType.vb: Timestamp.AddHours(Single)
 - uid: Lachee.Discord.Timestamp.AddHours*
   name: AddHours
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_AddHours_
@@ -1643,17 +1721,23 @@ references:
   fullName: Lachee.Discord.Timestamp.AddHours
   nameWithType: Timestamp.AddHours
 - uid: Lachee.Discord.Timestamp.AddMinutes(System.Int32)
-  name: AddMinutes(Int32)
+  name: AddMinutes(int)
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_AddMinutes_System_Int32_
   commentId: M:Lachee.Discord.Timestamp.AddMinutes(System.Int32)
-  fullName: Lachee.Discord.Timestamp.AddMinutes(System.Int32)
-  nameWithType: Timestamp.AddMinutes(Int32)
+  name.vb: AddMinutes(Integer)
+  fullName: Lachee.Discord.Timestamp.AddMinutes(int)
+  fullName.vb: Lachee.Discord.Timestamp.AddMinutes(Integer)
+  nameWithType: Timestamp.AddMinutes(int)
+  nameWithType.vb: Timestamp.AddMinutes(Integer)
 - uid: Lachee.Discord.Timestamp.AddMinutes(System.Single)
-  name: AddMinutes(Single)
+  name: AddMinutes(float)
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_AddMinutes_System_Single_
   commentId: M:Lachee.Discord.Timestamp.AddMinutes(System.Single)
-  fullName: Lachee.Discord.Timestamp.AddMinutes(System.Single)
-  nameWithType: Timestamp.AddMinutes(Single)
+  name.vb: AddMinutes(Single)
+  fullName: Lachee.Discord.Timestamp.AddMinutes(float)
+  fullName.vb: Lachee.Discord.Timestamp.AddMinutes(Single)
+  nameWithType: Timestamp.AddMinutes(float)
+  nameWithType.vb: Timestamp.AddMinutes(Single)
 - uid: Lachee.Discord.Timestamp.AddMinutes*
   name: AddMinutes
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_AddMinutes_
@@ -1662,11 +1746,14 @@ references:
   fullName: Lachee.Discord.Timestamp.AddMinutes
   nameWithType: Timestamp.AddMinutes
 - uid: Lachee.Discord.Timestamp.AddSeconds(System.Int32)
-  name: AddSeconds(Int32)
+  name: AddSeconds(int)
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_AddSeconds_System_Int32_
   commentId: M:Lachee.Discord.Timestamp.AddSeconds(System.Int32)
-  fullName: Lachee.Discord.Timestamp.AddSeconds(System.Int32)
-  nameWithType: Timestamp.AddSeconds(Int32)
+  name.vb: AddSeconds(Integer)
+  fullName: Lachee.Discord.Timestamp.AddSeconds(int)
+  fullName.vb: Lachee.Discord.Timestamp.AddSeconds(Integer)
+  nameWithType: Timestamp.AddSeconds(int)
+  nameWithType.vb: Timestamp.AddSeconds(Integer)
 - uid: Lachee.Discord.Timestamp.AddSeconds*
   name: AddSeconds
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_AddSeconds_
@@ -1675,11 +1762,14 @@ references:
   fullName: Lachee.Discord.Timestamp.AddSeconds
   nameWithType: Timestamp.AddSeconds
 - uid: Lachee.Discord.Timestamp.FromUnixMilliseconds(System.Int64)
-  name: FromUnixMilliseconds(Int64)
+  name: FromUnixMilliseconds(long)
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_FromUnixMilliseconds_System_Int64_
   commentId: M:Lachee.Discord.Timestamp.FromUnixMilliseconds(System.Int64)
-  fullName: Lachee.Discord.Timestamp.FromUnixMilliseconds(System.Int64)
-  nameWithType: Timestamp.FromUnixMilliseconds(Int64)
+  name.vb: FromUnixMilliseconds(Long)
+  fullName: Lachee.Discord.Timestamp.FromUnixMilliseconds(long)
+  fullName.vb: Lachee.Discord.Timestamp.FromUnixMilliseconds(Long)
+  nameWithType: Timestamp.FromUnixMilliseconds(long)
+  nameWithType.vb: Timestamp.FromUnixMilliseconds(Long)
 - uid: Lachee.Discord.Timestamp.FromUnixMilliseconds*
   name: FromUnixMilliseconds
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_FromUnixMilliseconds_
@@ -1732,82 +1822,15 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Timestamp.IsValid
   nameWithType: Timestamp.IsValid
-- uid: Lachee.Discord.Timestamp.op_Implicit(DateTime)~Lachee.Discord.Timestamp
-  name: Implicit(DateTime to Timestamp)
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_DateTime__Lachee_Discord_Timestamp
-  commentId: M:Lachee.Discord.Timestamp.op_Implicit(DateTime)~Lachee.Discord.Timestamp
-  name.vb: Widening(DateTime to Timestamp)
-  fullName: Lachee.Discord.Timestamp.Implicit(DateTime to Lachee.Discord.Timestamp)
-  fullName.vb: Lachee.Discord.Timestamp.Widening(DateTime to Lachee.Discord.Timestamp)
-  nameWithType: Timestamp.Implicit(DateTime to Timestamp)
-  nameWithType.vb: Timestamp.Widening(DateTime to Timestamp)
-- uid: Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~DateTime
-  name: Implicit(Timestamp to DateTime)
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_Lachee_Discord_Timestamp__DateTime
-  commentId: M:Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~DateTime
-  name.vb: Widening(Timestamp to DateTime)
-  fullName: Lachee.Discord.Timestamp.Implicit(Lachee.Discord.Timestamp to DateTime)
-  fullName.vb: Lachee.Discord.Timestamp.Widening(Lachee.Discord.Timestamp to DateTime)
-  nameWithType: Timestamp.Implicit(Timestamp to DateTime)
-  nameWithType.vb: Timestamp.Widening(Timestamp to DateTime)
-- uid: Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.Int64
-  name: Implicit(Timestamp to Int64)
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_Lachee_Discord_Timestamp__System_Int64
-  commentId: M:Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.Int64
-  name.vb: Widening(Timestamp to Int64)
-  fullName: Lachee.Discord.Timestamp.Implicit(Lachee.Discord.Timestamp to System.Int64)
-  fullName.vb: Lachee.Discord.Timestamp.Widening(Lachee.Discord.Timestamp to System.Int64)
-  nameWithType: Timestamp.Implicit(Timestamp to Int64)
-  nameWithType.vb: Timestamp.Widening(Timestamp to Int64)
-- uid: Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.Single
-  name: Implicit(Timestamp to Single)
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_Lachee_Discord_Timestamp__System_Single
-  commentId: M:Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.Single
-  name.vb: Widening(Timestamp to Single)
-  fullName: Lachee.Discord.Timestamp.Implicit(Lachee.Discord.Timestamp to System.Single)
-  fullName.vb: Lachee.Discord.Timestamp.Widening(Lachee.Discord.Timestamp to System.Single)
-  nameWithType: Timestamp.Implicit(Timestamp to Single)
-  nameWithType.vb: Timestamp.Widening(Timestamp to Single)
-- uid: Lachee.Discord.Timestamp.op_Implicit(System.Int64)~Lachee.Discord.Timestamp
-  name: Implicit(Int64 to Timestamp)
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_System_Int64__Lachee_Discord_Timestamp
-  commentId: M:Lachee.Discord.Timestamp.op_Implicit(System.Int64)~Lachee.Discord.Timestamp
-  name.vb: Widening(Int64 to Timestamp)
-  fullName: Lachee.Discord.Timestamp.Implicit(System.Int64 to Lachee.Discord.Timestamp)
-  fullName.vb: Lachee.Discord.Timestamp.Widening(System.Int64 to Lachee.Discord.Timestamp)
-  nameWithType: Timestamp.Implicit(Int64 to Timestamp)
-  nameWithType.vb: Timestamp.Widening(Int64 to Timestamp)
-- uid: Lachee.Discord.Timestamp.op_Implicit(System.Single)~Lachee.Discord.Timestamp
-  name: Implicit(Single to Timestamp)
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_System_Single__Lachee_Discord_Timestamp
-  commentId: M:Lachee.Discord.Timestamp.op_Implicit(System.Single)~Lachee.Discord.Timestamp
-  name.vb: Widening(Single to Timestamp)
-  fullName: Lachee.Discord.Timestamp.Implicit(System.Single to Lachee.Discord.Timestamp)
-  fullName.vb: Lachee.Discord.Timestamp.Widening(System.Single to Lachee.Discord.Timestamp)
-  nameWithType: Timestamp.Implicit(Single to Timestamp)
-  nameWithType.vb: Timestamp.Widening(Single to Timestamp)
-- uid: Lachee.Discord.Timestamp.op_Implicit*
-  name: Implicit
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_
-  commentId: Overload:Lachee.Discord.Timestamp.op_Implicit
-  isSpec: "True"
-  name.vb: Widening
-  fullName: Lachee.Discord.Timestamp.Implicit
-  fullName.vb: Lachee.Discord.Timestamp.Widening
-  nameWithType: Timestamp.Implicit
-  nameWithType.vb: Timestamp.Widening
-- uid: Lachee.Discord.Timestamp.timestamp
-  name: timestamp
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_timestamp
-  commentId: F:Lachee.Discord.Timestamp.timestamp
-  fullName: Lachee.Discord.Timestamp.timestamp
-  nameWithType: Timestamp.timestamp
-- uid: Lachee.Discord.Timestamp.ToUnixMilliseconds(DateTime)
+- uid: Lachee.Discord.Timestamp.ToUnixMilliseconds(System.DateTime)
   name: ToUnixMilliseconds(DateTime)
-  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_ToUnixMilliseconds_DateTime_
-  commentId: M:Lachee.Discord.Timestamp.ToUnixMilliseconds(DateTime)
-  fullName: Lachee.Discord.Timestamp.ToUnixMilliseconds(DateTime)
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_ToUnixMilliseconds_System_DateTime_
+  commentId: M:Lachee.Discord.Timestamp.ToUnixMilliseconds(System.DateTime)
+  name.vb: ToUnixMilliseconds(Date)
+  fullName: Lachee.Discord.Timestamp.ToUnixMilliseconds(System.DateTime)
+  fullName.vb: Lachee.Discord.Timestamp.ToUnixMilliseconds(Date)
   nameWithType: Timestamp.ToUnixMilliseconds(DateTime)
+  nameWithType.vb: Timestamp.ToUnixMilliseconds(Date)
 - uid: Lachee.Discord.Timestamp.ToUnixMilliseconds*
   name: ToUnixMilliseconds
   href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_ToUnixMilliseconds_
@@ -1815,6 +1838,76 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.Timestamp.ToUnixMilliseconds
   nameWithType: Timestamp.ToUnixMilliseconds
+- uid: Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.DateTime
+  name: implicit operator DateTime(Timestamp)
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_Lachee_Discord_Timestamp__System_DateTime
+  commentId: M:Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.DateTime
+  name.vb: CType(Timestamp)
+  fullName: Lachee.Discord.Timestamp.implicit operator System.DateTime(Lachee.Discord.Timestamp)
+  fullName.vb: Lachee.Discord.Timestamp.CType(Lachee.Discord.Timestamp)
+  nameWithType: Timestamp.implicit operator DateTime(Timestamp)
+  nameWithType.vb: Timestamp.CType(Timestamp)
+- uid: Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.Int64
+  name: implicit operator long(Timestamp)
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_Lachee_Discord_Timestamp__System_Int64
+  commentId: M:Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.Int64
+  name.vb: CType(Timestamp)
+  fullName: Lachee.Discord.Timestamp.implicit operator long(Lachee.Discord.Timestamp)
+  fullName.vb: Lachee.Discord.Timestamp.CType(Lachee.Discord.Timestamp)
+  nameWithType: Timestamp.implicit operator long(Timestamp)
+  nameWithType.vb: Timestamp.CType(Timestamp)
+- uid: Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.Single
+  name: implicit operator float(Timestamp)
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_Lachee_Discord_Timestamp__System_Single
+  commentId: M:Lachee.Discord.Timestamp.op_Implicit(Lachee.Discord.Timestamp)~System.Single
+  name.vb: CType(Timestamp)
+  fullName: Lachee.Discord.Timestamp.implicit operator float(Lachee.Discord.Timestamp)
+  fullName.vb: Lachee.Discord.Timestamp.CType(Lachee.Discord.Timestamp)
+  nameWithType: Timestamp.implicit operator float(Timestamp)
+  nameWithType.vb: Timestamp.CType(Timestamp)
+- uid: Lachee.Discord.Timestamp.op_Implicit(System.DateTime)~Lachee.Discord.Timestamp
+  name: implicit operator Timestamp(DateTime)
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_System_DateTime__Lachee_Discord_Timestamp
+  commentId: M:Lachee.Discord.Timestamp.op_Implicit(System.DateTime)~Lachee.Discord.Timestamp
+  name.vb: CType(Date)
+  fullName: Lachee.Discord.Timestamp.implicit operator Lachee.Discord.Timestamp(System.DateTime)
+  fullName.vb: Lachee.Discord.Timestamp.CType(Date)
+  nameWithType: Timestamp.implicit operator Timestamp(DateTime)
+  nameWithType.vb: Timestamp.CType(Date)
+- uid: Lachee.Discord.Timestamp.op_Implicit(System.Int64)~Lachee.Discord.Timestamp
+  name: implicit operator Timestamp(long)
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_System_Int64__Lachee_Discord_Timestamp
+  commentId: M:Lachee.Discord.Timestamp.op_Implicit(System.Int64)~Lachee.Discord.Timestamp
+  name.vb: CType(Long)
+  fullName: Lachee.Discord.Timestamp.implicit operator Lachee.Discord.Timestamp(long)
+  fullName.vb: Lachee.Discord.Timestamp.CType(Long)
+  nameWithType: Timestamp.implicit operator Timestamp(long)
+  nameWithType.vb: Timestamp.CType(Long)
+- uid: Lachee.Discord.Timestamp.op_Implicit(System.Single)~Lachee.Discord.Timestamp
+  name: implicit operator Timestamp(float)
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_System_Single__Lachee_Discord_Timestamp
+  commentId: M:Lachee.Discord.Timestamp.op_Implicit(System.Single)~Lachee.Discord.Timestamp
+  name.vb: CType(Single)
+  fullName: Lachee.Discord.Timestamp.implicit operator Lachee.Discord.Timestamp(float)
+  fullName.vb: Lachee.Discord.Timestamp.CType(Single)
+  nameWithType: Timestamp.implicit operator Timestamp(float)
+  nameWithType.vb: Timestamp.CType(Single)
+- uid: Lachee.Discord.Timestamp.op_Implicit*
+  name: implicit operator
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_op_Implicit_
+  commentId: Overload:Lachee.Discord.Timestamp.op_Implicit
+  isSpec: "True"
+  name.vb: CType
+  fullName: Lachee.Discord.Timestamp.implicit operator
+  fullName.vb: Lachee.Discord.Timestamp.CType
+  nameWithType: Timestamp.implicit operator
+  nameWithType.vb: Timestamp.CType
+- uid: Lachee.Discord.Timestamp.timestamp
+  name: timestamp
+  href: api/Lachee.Discord.Timestamp.html#Lachee_Discord_Timestamp_timestamp
+  commentId: F:Lachee.Discord.Timestamp.timestamp
+  fullName: Lachee.Discord.Timestamp.timestamp
+  nameWithType: Timestamp.timestamp
 - uid: Lachee.Discord.User
   name: User
   href: api/Lachee.Discord.User.html
@@ -1822,31 +1915,24 @@ references:
   fullName: Lachee.Discord.User
   nameWithType: User
 - uid: Lachee.Discord.User.#ctor(DiscordRPC.User)
-  name: User(DiscordRPC.User)
+  name: User(User)
   href: api/Lachee.Discord.User.html#Lachee_Discord_User__ctor_DiscordRPC_User_
   commentId: M:Lachee.Discord.User.#ctor(DiscordRPC.User)
+  name.vb: New(User)
   fullName: Lachee.Discord.User.User(DiscordRPC.User)
+  fullName.vb: Lachee.Discord.User.New(DiscordRPC.User)
   nameWithType: User.User(DiscordRPC.User)
+  nameWithType.vb: User.New(DiscordRPC.User)
 - uid: Lachee.Discord.User.#ctor*
   name: User
   href: api/Lachee.Discord.User.html#Lachee_Discord_User__ctor_
   commentId: Overload:Lachee.Discord.User.#ctor
   isSpec: "True"
+  name.vb: New
   fullName: Lachee.Discord.User.User
+  fullName.vb: Lachee.Discord.User.New
   nameWithType: User.User
-- uid: Lachee.Discord.User.avatar
-  name: avatar
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_avatar
-  commentId: P:Lachee.Discord.User.avatar
-  fullName: Lachee.Discord.User.avatar
-  nameWithType: User.avatar
-- uid: Lachee.Discord.User.avatar*
-  name: avatar
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_avatar_
-  commentId: Overload:Lachee.Discord.User.avatar
-  isSpec: "True"
-  fullName: Lachee.Discord.User.avatar
-  nameWithType: User.avatar
+  nameWithType.vb: User.New
 - uid: Lachee.Discord.User.AvatarDownloadCallback
   name: User.AvatarDownloadCallback
   href: api/Lachee.Discord.User.AvatarDownloadCallback.html
@@ -1866,38 +1952,12 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.User.AvatarFormat
   nameWithType: User.AvatarFormat
-- uid: Lachee.Discord.User.avatarHash
-  name: avatarHash
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_avatarHash
-  commentId: P:Lachee.Discord.User.avatarHash
-  fullName: Lachee.Discord.User.avatarHash
-  nameWithType: User.avatarHash
-- uid: Lachee.Discord.User.avatarHash*
-  name: avatarHash
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_avatarHash_
-  commentId: Overload:Lachee.Discord.User.avatarHash
-  isSpec: "True"
-  fullName: Lachee.Discord.User.avatarHash
-  nameWithType: User.avatarHash
 - uid: Lachee.Discord.User.CacheDirectory
   name: CacheDirectory
   href: api/Lachee.Discord.User.html#Lachee_Discord_User_CacheDirectory
   commentId: F:Lachee.Discord.User.CacheDirectory
   fullName: Lachee.Discord.User.CacheDirectory
   nameWithType: User.CacheDirectory
-- uid: Lachee.Discord.User.cacheFormat
-  name: cacheFormat
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_cacheFormat
-  commentId: P:Lachee.Discord.User.cacheFormat
-  fullName: Lachee.Discord.User.cacheFormat
-  nameWithType: User.cacheFormat
-- uid: Lachee.Discord.User.cacheFormat*
-  name: cacheFormat
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_cacheFormat_
-  commentId: Overload:Lachee.Discord.User.cacheFormat
-  isSpec: "True"
-  fullName: Lachee.Discord.User.cacheFormat
-  nameWithType: User.cacheFormat
 - uid: Lachee.Discord.User.CacheLevel
   name: CacheLevel
   href: api/Lachee.Discord.User.html#Lachee_Discord_User_CacheLevel
@@ -1934,6 +1994,139 @@ references:
   commentId: F:Lachee.Discord.User.CacheLevelFlag.UserId
   fullName: Lachee.Discord.User.CacheLevelFlag.UserId
   nameWithType: User.CacheLevelFlag.UserId
+- uid: Lachee.Discord.User.Equals(System.Object)
+  name: Equals(object)
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_Equals_System_Object_
+  commentId: M:Lachee.Discord.User.Equals(System.Object)
+  name.vb: Equals(Object)
+  fullName: Lachee.Discord.User.Equals(object)
+  fullName.vb: Lachee.Discord.User.Equals(Object)
+  nameWithType: User.Equals(object)
+  nameWithType.vb: User.Equals(Object)
+- uid: Lachee.Discord.User.Equals*
+  name: Equals
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_Equals_
+  commentId: Overload:Lachee.Discord.User.Equals
+  isSpec: "True"
+  fullName: Lachee.Discord.User.Equals
+  nameWithType: User.Equals
+- uid: Lachee.Discord.User.GetAvatar(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
+  name: GetAvatar(DiscordAvatarSize, AvatarDownloadCallback)
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetAvatar_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
+  commentId: M:Lachee.Discord.User.GetAvatar(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
+  fullName: Lachee.Discord.User.GetAvatar(Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
+  nameWithType: User.GetAvatar(DiscordAvatarSize, User.AvatarDownloadCallback)
+- uid: Lachee.Discord.User.GetAvatar*
+  name: GetAvatar
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetAvatar_
+  commentId: Overload:Lachee.Discord.User.GetAvatar
+  isSpec: "True"
+  fullName: Lachee.Discord.User.GetAvatar
+  nameWithType: User.GetAvatar
+- uid: Lachee.Discord.User.GetAvatarCoroutine(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
+  name: GetAvatarCoroutine(DiscordAvatarSize, AvatarDownloadCallback)
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetAvatarCoroutine_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
+  commentId: M:Lachee.Discord.User.GetAvatarCoroutine(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
+  fullName: Lachee.Discord.User.GetAvatarCoroutine(Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
+  nameWithType: User.GetAvatarCoroutine(DiscordAvatarSize, User.AvatarDownloadCallback)
+- uid: Lachee.Discord.User.GetAvatarCoroutine*
+  name: GetAvatarCoroutine
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetAvatarCoroutine_
+  commentId: Overload:Lachee.Discord.User.GetAvatarCoroutine
+  isSpec: "True"
+  fullName: Lachee.Discord.User.GetAvatarCoroutine
+  nameWithType: User.GetAvatarCoroutine
+- uid: Lachee.Discord.User.GetDefaultAvatarCoroutine(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
+  name: GetDefaultAvatarCoroutine(DiscordAvatarSize, AvatarDownloadCallback)
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetDefaultAvatarCoroutine_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
+  commentId: M:Lachee.Discord.User.GetDefaultAvatarCoroutine(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
+  fullName: Lachee.Discord.User.GetDefaultAvatarCoroutine(Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
+  nameWithType: User.GetDefaultAvatarCoroutine(DiscordAvatarSize, User.AvatarDownloadCallback)
+- uid: Lachee.Discord.User.GetDefaultAvatarCoroutine*
+  name: GetDefaultAvatarCoroutine
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetDefaultAvatarCoroutine_
+  commentId: Overload:Lachee.Discord.User.GetDefaultAvatarCoroutine
+  isSpec: "True"
+  fullName: Lachee.Discord.User.GetDefaultAvatarCoroutine
+  nameWithType: User.GetDefaultAvatarCoroutine
+- uid: Lachee.Discord.User.GetHashCode
+  name: GetHashCode()
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetHashCode
+  commentId: M:Lachee.Discord.User.GetHashCode
+  fullName: Lachee.Discord.User.GetHashCode()
+  nameWithType: User.GetHashCode()
+- uid: Lachee.Discord.User.GetHashCode*
+  name: GetHashCode
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetHashCode_
+  commentId: Overload:Lachee.Discord.User.GetHashCode
+  isSpec: "True"
+  fullName: Lachee.Discord.User.GetHashCode
+  nameWithType: User.GetHashCode
+- uid: Lachee.Discord.User.ID
+  name: ID
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_ID
+  commentId: P:Lachee.Discord.User.ID
+  fullName: Lachee.Discord.User.ID
+  nameWithType: User.ID
+- uid: Lachee.Discord.User.ID*
+  name: ID
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_ID_
+  commentId: Overload:Lachee.Discord.User.ID
+  isSpec: "True"
+  fullName: Lachee.Discord.User.ID
+  nameWithType: User.ID
+- uid: Lachee.Discord.User.ToString
+  name: ToString()
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_ToString
+  commentId: M:Lachee.Discord.User.ToString
+  fullName: Lachee.Discord.User.ToString()
+  nameWithType: User.ToString()
+- uid: Lachee.Discord.User.ToString*
+  name: ToString
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_ToString_
+  commentId: Overload:Lachee.Discord.User.ToString
+  isSpec: "True"
+  fullName: Lachee.Discord.User.ToString
+  nameWithType: User.ToString
+- uid: Lachee.Discord.User.avatar
+  name: avatar
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_avatar
+  commentId: P:Lachee.Discord.User.avatar
+  fullName: Lachee.Discord.User.avatar
+  nameWithType: User.avatar
+- uid: Lachee.Discord.User.avatar*
+  name: avatar
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_avatar_
+  commentId: Overload:Lachee.Discord.User.avatar
+  isSpec: "True"
+  fullName: Lachee.Discord.User.avatar
+  nameWithType: User.avatar
+- uid: Lachee.Discord.User.avatarHash
+  name: avatarHash
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_avatarHash
+  commentId: P:Lachee.Discord.User.avatarHash
+  fullName: Lachee.Discord.User.avatarHash
+  nameWithType: User.avatarHash
+- uid: Lachee.Discord.User.avatarHash*
+  name: avatarHash
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_avatarHash_
+  commentId: Overload:Lachee.Discord.User.avatarHash
+  isSpec: "True"
+  fullName: Lachee.Discord.User.avatarHash
+  nameWithType: User.avatarHash
+- uid: Lachee.Discord.User.cacheFormat
+  name: cacheFormat
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_cacheFormat
+  commentId: P:Lachee.Discord.User.cacheFormat
+  fullName: Lachee.Discord.User.cacheFormat
+  nameWithType: User.cacheFormat
+- uid: Lachee.Discord.User.cacheFormat*
+  name: cacheFormat
+  href: api/Lachee.Discord.User.html#Lachee_Discord_User_cacheFormat_
+  commentId: Overload:Lachee.Discord.User.cacheFormat
+  isSpec: "True"
+  fullName: Lachee.Discord.User.cacheFormat
+  nameWithType: User.cacheFormat
 - uid: Lachee.Discord.User.cacheSize
   name: cacheSize
   href: api/Lachee.Discord.User.html#Lachee_Discord_User_cacheSize
@@ -1986,125 +2179,34 @@ references:
   isSpec: "True"
   fullName: Lachee.Discord.User.displayName
   nameWithType: User.displayName
-- uid: Lachee.Discord.User.Equals(System.Object)
-  name: Equals(Object)
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_Equals_System_Object_
-  commentId: M:Lachee.Discord.User.Equals(System.Object)
-  fullName: Lachee.Discord.User.Equals(System.Object)
-  nameWithType: User.Equals(Object)
-- uid: Lachee.Discord.User.Equals*
-  name: Equals
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_Equals_
-  commentId: Overload:Lachee.Discord.User.Equals
-  isSpec: "True"
-  fullName: Lachee.Discord.User.Equals
-  nameWithType: User.Equals
-- uid: Lachee.Discord.User.GetAvatar(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  name: GetAvatar(DiscordAvatarSize, User.AvatarDownloadCallback)
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetAvatar_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
-  commentId: M:Lachee.Discord.User.GetAvatar(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  fullName: Lachee.Discord.User.GetAvatar(Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
-  nameWithType: User.GetAvatar(DiscordAvatarSize, User.AvatarDownloadCallback)
-- uid: Lachee.Discord.User.GetAvatar*
-  name: GetAvatar
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetAvatar_
-  commentId: Overload:Lachee.Discord.User.GetAvatar
-  isSpec: "True"
-  fullName: Lachee.Discord.User.GetAvatar
-  nameWithType: User.GetAvatar
-- uid: Lachee.Discord.User.GetAvatarCoroutine(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  name: GetAvatarCoroutine(DiscordAvatarSize, User.AvatarDownloadCallback)
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetAvatarCoroutine_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
-  commentId: M:Lachee.Discord.User.GetAvatarCoroutine(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  fullName: Lachee.Discord.User.GetAvatarCoroutine(Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
-  nameWithType: User.GetAvatarCoroutine(DiscordAvatarSize, User.AvatarDownloadCallback)
-- uid: Lachee.Discord.User.GetAvatarCoroutine*
-  name: GetAvatarCoroutine
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetAvatarCoroutine_
-  commentId: Overload:Lachee.Discord.User.GetAvatarCoroutine
-  isSpec: "True"
-  fullName: Lachee.Discord.User.GetAvatarCoroutine
-  nameWithType: User.GetAvatarCoroutine
-- uid: Lachee.Discord.User.GetDefaultAvatarCoroutine(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  name: GetDefaultAvatarCoroutine(DiscordAvatarSize, User.AvatarDownloadCallback)
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetDefaultAvatarCoroutine_Lachee_Discord_DiscordAvatarSize_Lachee_Discord_User_AvatarDownloadCallback_
-  commentId: M:Lachee.Discord.User.GetDefaultAvatarCoroutine(Lachee.Discord.DiscordAvatarSize,Lachee.Discord.User.AvatarDownloadCallback)
-  fullName: Lachee.Discord.User.GetDefaultAvatarCoroutine(Lachee.Discord.DiscordAvatarSize, Lachee.Discord.User.AvatarDownloadCallback)
-  nameWithType: User.GetDefaultAvatarCoroutine(DiscordAvatarSize, User.AvatarDownloadCallback)
-- uid: Lachee.Discord.User.GetDefaultAvatarCoroutine*
-  name: GetDefaultAvatarCoroutine
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetDefaultAvatarCoroutine_
-  commentId: Overload:Lachee.Discord.User.GetDefaultAvatarCoroutine
-  isSpec: "True"
-  fullName: Lachee.Discord.User.GetDefaultAvatarCoroutine
-  nameWithType: User.GetDefaultAvatarCoroutine
-- uid: Lachee.Discord.User.GetHashCode
-  name: GetHashCode()
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetHashCode
-  commentId: M:Lachee.Discord.User.GetHashCode
-  fullName: Lachee.Discord.User.GetHashCode()
-  nameWithType: User.GetHashCode()
-- uid: Lachee.Discord.User.GetHashCode*
-  name: GetHashCode
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_GetHashCode_
-  commentId: Overload:Lachee.Discord.User.GetHashCode
-  isSpec: "True"
-  fullName: Lachee.Discord.User.GetHashCode
-  nameWithType: User.GetHashCode
-- uid: Lachee.Discord.User.ID
-  name: ID
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_ID
-  commentId: P:Lachee.Discord.User.ID
-  fullName: Lachee.Discord.User.ID
-  nameWithType: User.ID
-- uid: Lachee.Discord.User.ID*
-  name: ID
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_ID_
-  commentId: Overload:Lachee.Discord.User.ID
-  isSpec: "True"
-  fullName: Lachee.Discord.User.ID
-  nameWithType: User.ID
 - uid: Lachee.Discord.User.op_Implicit(DiscordRPC.User)~Lachee.Discord.User
-  name: Implicit(DiscordRPC.User to User)
+  name: implicit operator User(User)
   href: api/Lachee.Discord.User.html#Lachee_Discord_User_op_Implicit_DiscordRPC_User__Lachee_Discord_User
   commentId: M:Lachee.Discord.User.op_Implicit(DiscordRPC.User)~Lachee.Discord.User
-  name.vb: Widening(DiscordRPC.User to User)
-  fullName: Lachee.Discord.User.Implicit(DiscordRPC.User to Lachee.Discord.User)
-  fullName.vb: Lachee.Discord.User.Widening(DiscordRPC.User to Lachee.Discord.User)
-  nameWithType: User.Implicit(DiscordRPC.User to User)
-  nameWithType.vb: User.Widening(DiscordRPC.User to User)
+  name.vb: CType(User)
+  fullName: Lachee.Discord.User.implicit operator Lachee.Discord.User(DiscordRPC.User)
+  fullName.vb: Lachee.Discord.User.CType(DiscordRPC.User)
+  nameWithType: User.implicit operator User(DiscordRPC.User)
+  nameWithType.vb: User.CType(DiscordRPC.User)
 - uid: Lachee.Discord.User.op_Implicit(Lachee.Discord.User)~DiscordRPC.User
-  name: Implicit(User to DiscordRPC.User)
+  name: implicit operator User(User)
   href: api/Lachee.Discord.User.html#Lachee_Discord_User_op_Implicit_Lachee_Discord_User__DiscordRPC_User
   commentId: M:Lachee.Discord.User.op_Implicit(Lachee.Discord.User)~DiscordRPC.User
-  name.vb: Widening(User to DiscordRPC.User)
-  fullName: Lachee.Discord.User.Implicit(Lachee.Discord.User to DiscordRPC.User)
-  fullName.vb: Lachee.Discord.User.Widening(Lachee.Discord.User to DiscordRPC.User)
-  nameWithType: User.Implicit(User to DiscordRPC.User)
-  nameWithType.vb: User.Widening(User to DiscordRPC.User)
+  name.vb: CType(User)
+  fullName: Lachee.Discord.User.implicit operator DiscordRPC.User(Lachee.Discord.User)
+  fullName.vb: Lachee.Discord.User.CType(Lachee.Discord.User)
+  nameWithType: User.implicit operator DiscordRPC.User(User)
+  nameWithType.vb: User.CType(User)
 - uid: Lachee.Discord.User.op_Implicit*
-  name: Implicit
+  name: implicit operator
   href: api/Lachee.Discord.User.html#Lachee_Discord_User_op_Implicit_
   commentId: Overload:Lachee.Discord.User.op_Implicit
   isSpec: "True"
-  name.vb: Widening
-  fullName: Lachee.Discord.User.Implicit
-  fullName.vb: Lachee.Discord.User.Widening
-  nameWithType: User.Implicit
-  nameWithType.vb: User.Widening
-- uid: Lachee.Discord.User.ToString
-  name: ToString()
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_ToString
-  commentId: M:Lachee.Discord.User.ToString
-  fullName: Lachee.Discord.User.ToString()
-  nameWithType: User.ToString()
-- uid: Lachee.Discord.User.ToString*
-  name: ToString
-  href: api/Lachee.Discord.User.html#Lachee_Discord_User_ToString_
-  commentId: Overload:Lachee.Discord.User.ToString
-  isSpec: "True"
-  fullName: Lachee.Discord.User.ToString
-  nameWithType: User.ToString
+  name.vb: CType
+  fullName: Lachee.Discord.User.implicit operator
+  fullName.vb: Lachee.Discord.User.CType
+  nameWithType: User.implicit operator
+  nameWithType.vb: User.CType
 - uid: Lachee.Discord.User.username
   name: username
   href: api/Lachee.Discord.User.html#Lachee_Discord_User_username
@@ -2200,18 +2302,24 @@ references:
   fullName: Lachee.IO.NamedPipeClientStream
   nameWithType: NamedPipeClientStream
 - uid: Lachee.IO.NamedPipeClientStream.#ctor(System.String,System.String)
-  name: NamedPipeClientStream(String, String)
+  name: NamedPipeClientStream(string, string)
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream__ctor_System_String_System_String_
   commentId: M:Lachee.IO.NamedPipeClientStream.#ctor(System.String,System.String)
-  fullName: Lachee.IO.NamedPipeClientStream.NamedPipeClientStream(System.String, System.String)
-  nameWithType: NamedPipeClientStream.NamedPipeClientStream(String, String)
+  name.vb: New(String, String)
+  fullName: Lachee.IO.NamedPipeClientStream.NamedPipeClientStream(string, string)
+  fullName.vb: Lachee.IO.NamedPipeClientStream.New(String, String)
+  nameWithType: NamedPipeClientStream.NamedPipeClientStream(string, string)
+  nameWithType.vb: NamedPipeClientStream.New(String, String)
 - uid: Lachee.IO.NamedPipeClientStream.#ctor*
   name: NamedPipeClientStream
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream__ctor_
   commentId: Overload:Lachee.IO.NamedPipeClientStream.#ctor
   isSpec: "True"
+  name.vb: New
   fullName: Lachee.IO.NamedPipeClientStream.NamedPipeClientStream
+  fullName.vb: Lachee.IO.NamedPipeClientStream.New
   nameWithType: NamedPipeClientStream.NamedPipeClientStream
+  nameWithType.vb: NamedPipeClientStream.New
 - uid: Lachee.IO.NamedPipeClientStream.CanRead
   name: CanRead
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_CanRead
@@ -2278,11 +2386,14 @@ references:
   fullName: Lachee.IO.NamedPipeClientStream.Disconnect
   nameWithType: NamedPipeClientStream.Disconnect
 - uid: Lachee.IO.NamedPipeClientStream.Dispose(System.Boolean)
-  name: Dispose(Boolean)
+  name: Dispose(bool)
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Dispose_System_Boolean_
   commentId: M:Lachee.IO.NamedPipeClientStream.Dispose(System.Boolean)
-  fullName: Lachee.IO.NamedPipeClientStream.Dispose(System.Boolean)
-  nameWithType: NamedPipeClientStream.Dispose(Boolean)
+  name.vb: Dispose(Boolean)
+  fullName: Lachee.IO.NamedPipeClientStream.Dispose(bool)
+  fullName.vb: Lachee.IO.NamedPipeClientStream.Dispose(Boolean)
+  nameWithType: NamedPipeClientStream.Dispose(bool)
+  nameWithType.vb: NamedPipeClientStream.Dispose(Boolean)
 - uid: Lachee.IO.NamedPipeClientStream.Dispose*
   name: Dispose
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Dispose_
@@ -2291,18 +2402,21 @@ references:
   fullName: Lachee.IO.NamedPipeClientStream.Dispose
   nameWithType: NamedPipeClientStream.Dispose
 - uid: Lachee.IO.NamedPipeClientStream.Finalize
-  name: Finalize()
+  name: ~NamedPipeClientStream()
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Finalize
   commentId: M:Lachee.IO.NamedPipeClientStream.Finalize
-  fullName: Lachee.IO.NamedPipeClientStream.Finalize()
-  nameWithType: NamedPipeClientStream.Finalize()
+  name.vb: ''
+  fullName: Lachee.IO.NamedPipeClientStream.~NamedPipeClientStream()
+  fullName.vb: ''
+  nameWithType: NamedPipeClientStream.~NamedPipeClientStream()
+  nameWithType.vb: ''
 - uid: Lachee.IO.NamedPipeClientStream.Finalize*
-  name: Finalize
+  name: ~NamedPipeClientStream
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Finalize_
   commentId: Overload:Lachee.IO.NamedPipeClientStream.Finalize
   isSpec: "True"
-  fullName: Lachee.IO.NamedPipeClientStream.Finalize
-  nameWithType: NamedPipeClientStream.Finalize
+  fullName: Lachee.IO.NamedPipeClientStream.~NamedPipeClientStream
+  nameWithType: NamedPipeClientStream.~NamedPipeClientStream
 - uid: Lachee.IO.NamedPipeClientStream.Flush
   name: Flush()
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Flush
@@ -2369,14 +2483,14 @@ references:
   fullName: Lachee.IO.NamedPipeClientStream.Position
   nameWithType: NamedPipeClientStream.Position
 - uid: Lachee.IO.NamedPipeClientStream.Read(System.Byte[],System.Int32,System.Int32)
-  name: Read(Byte[], Int32, Int32)
+  name: Read(byte[], int, int)
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Read_System_Byte___System_Int32_System_Int32_
   commentId: M:Lachee.IO.NamedPipeClientStream.Read(System.Byte[],System.Int32,System.Int32)
-  name.vb: Read(Byte(), Int32, Int32)
-  fullName: Lachee.IO.NamedPipeClientStream.Read(System.Byte[], System.Int32, System.Int32)
-  fullName.vb: Lachee.IO.NamedPipeClientStream.Read(System.Byte(), System.Int32, System.Int32)
-  nameWithType: NamedPipeClientStream.Read(Byte[], Int32, Int32)
-  nameWithType.vb: NamedPipeClientStream.Read(Byte(), Int32, Int32)
+  name.vb: Read(Byte(), Integer, Integer)
+  fullName: Lachee.IO.NamedPipeClientStream.Read(byte[], int, int)
+  fullName.vb: Lachee.IO.NamedPipeClientStream.Read(Byte(), Integer, Integer)
+  nameWithType: NamedPipeClientStream.Read(byte[], int, int)
+  nameWithType.vb: NamedPipeClientStream.Read(Byte(), Integer, Integer)
 - uid: Lachee.IO.NamedPipeClientStream.Read*
   name: Read
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Read_
@@ -2384,12 +2498,15 @@ references:
   isSpec: "True"
   fullName: Lachee.IO.NamedPipeClientStream.Read
   nameWithType: NamedPipeClientStream.Read
-- uid: Lachee.IO.NamedPipeClientStream.Seek(System.Int64,SeekOrigin)
-  name: Seek(Int64, SeekOrigin)
-  href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Seek_System_Int64_SeekOrigin_
-  commentId: M:Lachee.IO.NamedPipeClientStream.Seek(System.Int64,SeekOrigin)
-  fullName: Lachee.IO.NamedPipeClientStream.Seek(System.Int64, SeekOrigin)
-  nameWithType: NamedPipeClientStream.Seek(Int64, SeekOrigin)
+- uid: Lachee.IO.NamedPipeClientStream.Seek(System.Int64,System.IO.SeekOrigin)
+  name: Seek(long, SeekOrigin)
+  href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Seek_System_Int64_System_IO_SeekOrigin_
+  commentId: M:Lachee.IO.NamedPipeClientStream.Seek(System.Int64,System.IO.SeekOrigin)
+  name.vb: Seek(Long, SeekOrigin)
+  fullName: Lachee.IO.NamedPipeClientStream.Seek(long, System.IO.SeekOrigin)
+  fullName.vb: Lachee.IO.NamedPipeClientStream.Seek(Long, System.IO.SeekOrigin)
+  nameWithType: NamedPipeClientStream.Seek(long, SeekOrigin)
+  nameWithType.vb: NamedPipeClientStream.Seek(Long, SeekOrigin)
 - uid: Lachee.IO.NamedPipeClientStream.Seek*
   name: Seek
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Seek_
@@ -2398,11 +2515,14 @@ references:
   fullName: Lachee.IO.NamedPipeClientStream.Seek
   nameWithType: NamedPipeClientStream.Seek
 - uid: Lachee.IO.NamedPipeClientStream.SetLength(System.Int64)
-  name: SetLength(Int64)
+  name: SetLength(long)
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_SetLength_System_Int64_
   commentId: M:Lachee.IO.NamedPipeClientStream.SetLength(System.Int64)
-  fullName: Lachee.IO.NamedPipeClientStream.SetLength(System.Int64)
-  nameWithType: NamedPipeClientStream.SetLength(Int64)
+  name.vb: SetLength(Long)
+  fullName: Lachee.IO.NamedPipeClientStream.SetLength(long)
+  fullName.vb: Lachee.IO.NamedPipeClientStream.SetLength(Long)
+  nameWithType: NamedPipeClientStream.SetLength(long)
+  nameWithType.vb: NamedPipeClientStream.SetLength(Long)
 - uid: Lachee.IO.NamedPipeClientStream.SetLength*
   name: SetLength
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_SetLength_
@@ -2411,14 +2531,14 @@ references:
   fullName: Lachee.IO.NamedPipeClientStream.SetLength
   nameWithType: NamedPipeClientStream.SetLength
 - uid: Lachee.IO.NamedPipeClientStream.Write(System.Byte[],System.Int32,System.Int32)
-  name: Write(Byte[], Int32, Int32)
+  name: Write(byte[], int, int)
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Write_System_Byte___System_Int32_System_Int32_
   commentId: M:Lachee.IO.NamedPipeClientStream.Write(System.Byte[],System.Int32,System.Int32)
-  name.vb: Write(Byte(), Int32, Int32)
-  fullName: Lachee.IO.NamedPipeClientStream.Write(System.Byte[], System.Int32, System.Int32)
-  fullName.vb: Lachee.IO.NamedPipeClientStream.Write(System.Byte(), System.Int32, System.Int32)
-  nameWithType: NamedPipeClientStream.Write(Byte[], Int32, Int32)
-  nameWithType.vb: NamedPipeClientStream.Write(Byte(), Int32, Int32)
+  name.vb: Write(Byte(), Integer, Integer)
+  fullName: Lachee.IO.NamedPipeClientStream.Write(byte[], int, int)
+  fullName.vb: Lachee.IO.NamedPipeClientStream.Write(Byte(), Integer, Integer)
+  nameWithType: NamedPipeClientStream.Write(byte[], int, int)
+  nameWithType.vb: NamedPipeClientStream.Write(Byte(), Integer, Integer)
 - uid: Lachee.IO.NamedPipeClientStream.Write*
   name: Write
   href: api/Lachee.IO.NamedPipeClientStream.html#Lachee_IO_NamedPipeClientStream_Write_

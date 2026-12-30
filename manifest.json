@@ -1,4 +1,5 @@
 {
+  "docfx_version": "2.82.0+313077c44426d596596696a799f0d672bf347920",
   "sitemap": {
     "fileOptions": {
       "api/*": {
@@ -9,8 +10,7 @@
     "baseUrl": "https://lachee.github.io/unity-utilities/",
     "changefreq": "yearly"
   },
-  "homepages": [],
-  "source_base_path": "D:/a/discord-rpc-unity/discord-rpc-unity/Documentation~",
+  "source_base_path": "/home/runner/work/discord-rpc-unity/discord-rpc-unity/Documentation~",
   "xrefmap": "xrefmap.yml",
   "files": [
     {
@@ -19,805 +19,924 @@
         "resource": {
           "relative_path": "index.json"
         }
-      },
-      "is_incremental": false
+      }
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Asset.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Asset.html",
-          "hash": "tOhXF9x137dBb+KLdP0SSGMZ81DE9KiAcb/4TvrrSts="
+          "relative_path": "api/Lachee.Discord.Asset.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Asset",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Attributes.CharacterLimitAttribute.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Attributes.CharacterLimitAttribute.html",
-          "hash": "NKY0xsxW8zo8Y68B1jR8AbkbXUf0hY7cLJaF5tQsdrQ="
+          "relative_path": "api/Lachee.Discord.Attributes.CharacterLimitAttribute.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Attributes.CharacterLimitAttribute",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Attributes.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Attributes.html",
-          "hash": "vInRF+RyLTjh7hGl4VuJkjm2N0daAZSJ67ucuXcWuxE="
+          "relative_path": "api/Lachee.Discord.Attributes.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Attributes",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Button.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Button.html",
-          "hash": "olpth9TKQtMsp71vupHacK37ILcXRY/I3RgJwRIoBeg="
+          "relative_path": "api/Lachee.Discord.Button.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Button",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.CloseMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.CloseMessageEvent.html",
-          "hash": "dCQ0GLdYjGENp9P0RkUVWaRmTwavIhc2L04OKIzve1Q="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.CloseMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.CloseMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.ConnectionEstablishedMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.ConnectionEstablishedMessageEvent.html",
-          "hash": "Dc4JggYB9BKtZ19q3Qro0qoSxAF2wPtBOB2phqxt/0s="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.ConnectionEstablishedMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.ConnectionEstablishedMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.ConnectionFailedMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.ConnectionFailedMessageEvent.html",
-          "hash": "hXJwhxo+vPRjqruBvGAerw33gfad0afK5SiOo3/ECK8="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.ConnectionFailedMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.ConnectionFailedMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.ErrorMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.ErrorMessageEvent.html",
-          "hash": "Xq2uUw7EW+4N4lzx7yOXFb1KYW/oFyb9Yx/bML1TnJU="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.ErrorMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.ErrorMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.JoinMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.JoinMessageEvent.html",
-          "hash": "B6OC4FI5Vjny+nvFcStRl+hDYAA/mT75kuLN3WT3v0I="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.JoinMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.JoinMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.JoinRequestMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.JoinRequestMessageEvent.html",
-          "hash": "wap+x0yfIhdS/zdXNyrfknlebAW79xgETLIKb0qGsMk="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.JoinRequestMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.JoinRequestMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.PresenceMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.PresenceMessageEvent.html",
-          "hash": "smw2SPv14304H24CEivwygvCUoYrHKX7UMVufXPgSE4="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.PresenceMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.PresenceMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.ReadyMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.ReadyMessageEvent.html",
-          "hash": "GjunRVkwOB7GL/U/DC4h8jykq1ah66GoeXiJzPstxu8="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.ReadyMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.ReadyMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.SpectateMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.SpectateMessageEvent.html",
-          "hash": "/ZBX6XJJWSMzWGVtpX7ok7UO+NZWB/LiX1NxO+fIZ18="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.SpectateMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.SpectateMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.SubscribeMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.SubscribeMessageEvent.html",
-          "hash": "IwRIy7Mgr6wUVR1ushRMlWwDdumQz1OK4r7HLo0r4q4="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.SubscribeMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.SubscribeMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.UnsubscribeMessageEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.UnsubscribeMessageEvent.html",
-          "hash": "5qRliPy2ytrUxfW8iD5b4afxFgULiJUAjGaZ8NZqGK0="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.UnsubscribeMessageEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents.UnsubscribeMessageEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.MessageEvents.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.MessageEvents.html",
-          "hash": "fhLld6El8Fhrw9mRQfLH7h+sF8baFW37AAO20OV6iyU="
+          "relative_path": "api/Lachee.Discord.Control.MessageEvents.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.MessageEvents",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.UnityLogger.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.UnityLogger.html",
-          "hash": "YBvytPd+v3m7HhZZ1h/29H7NtPH0M5xHUUECa+pVx2s="
+          "relative_path": "api/Lachee.Discord.Control.UnityLogger.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control.UnityLogger",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.Control.UnityLogger.yml\" sourcestartlinenumber=\"1\">This is a bridge between the Discord IPC logging and Unity Logging. Useful for debugging errors within the pipe.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Control.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Control.html",
-          "hash": "Z6bl4uXiJYCAHQmOeNedJPFrYhaIcFZQI+uECzG0sr4="
+          "relative_path": "api/Lachee.Discord.Control.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Control",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordAsset.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordAsset.html",
-          "hash": "UKRebYEKyQTblXFkQQ7FMwFfav/ZnwcoYS6IHTrKhyg="
+          "relative_path": "api/Lachee.Discord.DiscordAsset.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordAsset",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordAvatarFormat.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordAvatarFormat.html",
-          "hash": "wRF+GsAGH8XWIWq8pumHJOBXqQmzHt7qHoSJF7fApnE="
+          "relative_path": "api/Lachee.Discord.DiscordAvatarFormat.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordAvatarFormat",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.DiscordAvatarFormat.yml\" sourcestartlinenumber=\"1\">The format of the discord avatars in the cache</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordAvatarSize.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordAvatarSize.html",
-          "hash": "m/A8xQ4dLN2lcXHmuNP4PGNfAXAsMVRixCLZPdZQ3fI="
+          "relative_path": "api/Lachee.Discord.DiscordAvatarSize.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordAvatarSize",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.DiscordAvatarSize.yml\" sourcestartlinenumber=\"1\">Possible square sizes of avatars.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordButton.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordButton.html",
-          "hash": "9SZOkbIWSX1R6Lgfc+6dW5rRiK5AJlFvLEfSHxFP1n0="
+          "relative_path": "api/Lachee.Discord.DiscordButton.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordButton",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordManager.Pipe.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordManager.Pipe.html",
-          "hash": "8/BVSam0eO67JYJTXo3C7WS/YStXJHrzph789pJK+lc="
+          "relative_path": "api/Lachee.Discord.DiscordManager.Pipe.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordManager.Pipe",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.DiscordManager.Pipe.yml\" sourcestartlinenumber=\"1\">All possible pipes discord can be found on.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordManager.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordManager.html",
-          "hash": "5FY8fIVAd9e8hF1JjpUlVFxdKaa52Dic6LZHh42f4G4="
+          "relative_path": "api/Lachee.Discord.DiscordManager.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordManager",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.DiscordManager.yml\" sourcestartlinenumber=\"1\">A wrapper for the Discord Sharp Client, providing useful utilities in a Unity-Friendly form.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordParty.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordParty.html",
-          "hash": "n3s/ti9EErNplxgprXyr5pZz2AG0iumNkkAj7GdZkfE="
+          "relative_path": "api/Lachee.Discord.DiscordParty.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordParty",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordPresence.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordPresence.html",
-          "hash": "Mwt9OJ6Mkm7xqMObOwfmYoLZGPLhxjWCf/Bg46a6YcY="
+          "relative_path": "api/Lachee.Discord.DiscordPresence.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordPresence",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordSecrets.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordSecrets.html",
-          "hash": "vOOtBtErm28ew/lsRXQfmmEpV/fvrC6sYa9BnF/vfyY="
+          "relative_path": "api/Lachee.Discord.DiscordSecrets.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordSecrets",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordTimestamp.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordTimestamp.html",
-          "hash": "pOcY+ZxuatMkrf454/iV4OS/PiclCjB9GE4+ePAw9oY="
+          "relative_path": "api/Lachee.Discord.DiscordTimestamp.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordTimestamp",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.DiscordUserExtension.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.DiscordUserExtension.html",
-          "hash": "U6XM9qX+hN8qGS9e+osJ8TVOGJTn2PnyMALeu2R4Zgw="
+          "relative_path": "api/Lachee.Discord.DiscordUserExtension.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.DiscordUserExtension",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.DiscordUserExtension.yml\" sourcestartlinenumber=\"1\">Collection of extensions to the DiscordRPC.User class.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Editor.SerializedPropertyExtensions.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Editor.SerializedPropertyExtensions.html",
-          "hash": "kvidXKb8eMga92KYq1t0rEjH3hKhJl4L9Oz3Ud8D0QY="
+          "relative_path": "api/Lachee.Discord.Editor.SerializedPropertyExtensions.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Editor.SerializedPropertyExtensions",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Editor.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Editor.html",
-          "hash": "hadBxfPcFetzXOBxLmtBMG72IfuPia4avkhNaMFqKWk="
+          "relative_path": "api/Lachee.Discord.Editor.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Editor",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Event.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Event.html",
-          "hash": "p+/srpWM1R/4c2Zat95MComJuHetOWmVuM5Sn2vs7yU="
+          "relative_path": "api/Lachee.Discord.Event.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Event",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.Event.yml\" sourcestartlinenumber=\"1\">Events to receive from Discord</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.EventExtension.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.EventExtension.html",
-          "hash": "SFsyf/iBaTS+fwFFpMHsnSSzY+L2lDK4AmYbK+rCSQc="
+          "relative_path": "api/Lachee.Discord.EventExtension.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.EventExtension",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.JoinRequestEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.JoinRequestEvent.html",
-          "hash": "hAayK3cXVa7stncdQA+HpoVkqZ4dnmUGTjp+sjOMLMU="
+          "relative_path": "api/Lachee.Discord.Events.JoinRequestEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.JoinRequestEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.PresenceEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.PresenceEvent.html",
-          "hash": "VB1h99UuXf5KylY7bxEydIE6AV/yvvd8Gcs+KyMto90="
+          "relative_path": "api/Lachee.Discord.Events.PresenceEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.PresenceEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.ReadyEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.ReadyEvent.html",
-          "hash": "2tOELTnGG8ulXAI8PXDOaLEKoaQw/CdlCl4SFLRzyQ0="
+          "relative_path": "api/Lachee.Discord.Events.ReadyEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.ReadyEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityCloseEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityCloseEvent.html",
-          "hash": "l70y3frbIMUkLCwh8pA99Azu+B6qwr02sXa4xtsy1nY="
+          "relative_path": "api/Lachee.Discord.Events.UnityCloseEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityCloseEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityConnectionEstablishedEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityConnectionEstablishedEvent.html",
-          "hash": "NOkJBs6XanDaGNWMyzckCh3MSAxb8e3H3l4smCP4QPg="
+          "relative_path": "api/Lachee.Discord.Events.UnityConnectionEstablishedEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityConnectionEstablishedEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityConnectionFailedEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityConnectionFailedEvent.html",
-          "hash": "YcvDwsuHCH4ecKYIlW+x38ekBFom8qxyA177vPnZqkQ="
+          "relative_path": "api/Lachee.Discord.Events.UnityConnectionFailedEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityConnectionFailedEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityErrorEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityErrorEvent.html",
-          "hash": "8ZdgGgrtCR+/wJ1uwqz6EMUFB49F/c740xz4XnSflkM="
+          "relative_path": "api/Lachee.Discord.Events.UnityErrorEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityErrorEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityJoinEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityJoinEvent.html",
-          "hash": "VwGipsf3zDsjlzThLylInBQSrjBTzJ2aFb7OOW9JzxA="
+          "relative_path": "api/Lachee.Discord.Events.UnityJoinEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityJoinEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityJoinRequestEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityJoinRequestEvent.html",
-          "hash": "YhlCNc3riQyH4KLn9bbUTNJExmPyDxrJvdZ8Qf8kXQQ="
+          "relative_path": "api/Lachee.Discord.Events.UnityJoinRequestEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityJoinRequestEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityPresenceEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityPresenceEvent.html",
-          "hash": "TX0JydKEPyt9KebXikHErssZ5D2DDawzpnxOG+mk3M8="
+          "relative_path": "api/Lachee.Discord.Events.UnityPresenceEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityPresenceEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityReadyEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityReadyEvent.html",
-          "hash": "sGRMMF7EimFKtdlkE2YzGTa4DXdkpRAmkL7VVSWkmH4="
+          "relative_path": "api/Lachee.Discord.Events.UnityReadyEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityReadyEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnitySpectateEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnitySpectateEvent.html",
-          "hash": "MOHE4W5PezO/T6Hiqyk9Eh+BD19njh1seCGU9o97WQo="
+          "relative_path": "api/Lachee.Discord.Events.UnitySpectateEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnitySpectateEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnitySubscribeEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnitySubscribeEvent.html",
-          "hash": "4fOQSyj3bSYn7AmlMYdOdBPHv03IP5GhPQkNSP9ZpdE="
+          "relative_path": "api/Lachee.Discord.Events.UnitySubscribeEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnitySubscribeEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.UnityUnsubscribeEvent.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.UnityUnsubscribeEvent.html",
-          "hash": "2i0IveYzRf0WNzDnK4CrG92kpjJPeD/Z/9TbV+QTWiU="
+          "relative_path": "api/Lachee.Discord.Events.UnityUnsubscribeEvent.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events.UnityUnsubscribeEvent",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Events.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Events.html",
-          "hash": "48r+HtOjvBrLtkU6LcqkzWU9K3/PSSr9jB4cyW6uh7w="
+          "relative_path": "api/Lachee.Discord.Events.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Events",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Party.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Party.html",
-          "hash": "eeU4rIlnpDEVQPz0soqCsnvm/5jeHdvrj+rukWAnnYM="
+          "relative_path": "api/Lachee.Discord.Party.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Party",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Presence.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Presence.html",
-          "hash": "Af/7u9MpSi++opJL3n0kOArce42Y81UatJzARRzKB9M="
+          "relative_path": "api/Lachee.Discord.Presence.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Presence",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Secrets.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Secrets.html",
-          "hash": "0kOAtNJ98V9a7ThKqJ77tNy8AHc93dJiMeRtfw2QtI4="
+          "relative_path": "api/Lachee.Discord.Secrets.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Secrets",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.Timestamp.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.Timestamp.html",
-          "hash": "kpoxbIvuwVUb8znwKNRLoSA5LVNf8S0vo5hwwlRGpA0="
+          "relative_path": "api/Lachee.Discord.Timestamp.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.Timestamp",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.Timestamp.yml\" sourcestartlinenumber=\"1\">A special time class that can convert all manners of time into timestamps.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.User.AvatarDownloadCallback.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.User.AvatarDownloadCallback.html",
-          "hash": "P69A83tI9tFlH6ILsgk3R2Rq3yklzBm9hJX/atSBjsc="
+          "relative_path": "api/Lachee.Discord.User.AvatarDownloadCallback.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.User.AvatarDownloadCallback",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.User.AvatarDownloadCallback.yml\" sourcestartlinenumber=\"1\">An event that is triggered when the avatar finishes downloading.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.User.CacheLevelFlag.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.User.CacheLevelFlag.html",
-          "hash": "Z6n2VjKFhZGqtapiW4p8TACi+td18cmatuIxRFIPPps="
+          "relative_path": "api/Lachee.Discord.User.CacheLevelFlag.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.User.CacheLevelFlag",
+      "Summary": "<p sourcefile=\"api/Lachee.Discord.User.CacheLevelFlag.yml\" sourcestartlinenumber=\"1\">Caching Level. This is a flag.</p>\n"
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.User.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.User.html",
-          "hash": "goXypIW/a9tp0D75gQjMi/3XORCljfuQWkJDuS2TRLI="
+          "relative_path": "api/Lachee.Discord.User.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord.User",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.Discord.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.Discord.html",
-          "hash": "wOauz2IgyP4RVPHhhKoZTAHKUw9KRMRL7G7iDUd1NdI="
+          "relative_path": "api/Lachee.Discord.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.Discord",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.IO.Exceptions.NamedPipeConnectionException.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.IO.Exceptions.NamedPipeConnectionException.html",
-          "hash": "LOThYnJ7dJf07LVAnQ4k3ntffW8l3w+FTJKTErVeCZ0="
+          "relative_path": "api/Lachee.IO.Exceptions.NamedPipeConnectionException.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.IO.Exceptions.NamedPipeConnectionException",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.IO.Exceptions.NamedPipeOpenException.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.IO.Exceptions.NamedPipeOpenException.html",
-          "hash": "lTyl7xPIAb+zG1XtdZPPD02Me12WoJ7NLVBgPpagkmI="
+          "relative_path": "api/Lachee.IO.Exceptions.NamedPipeOpenException.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.IO.Exceptions.NamedPipeOpenException",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.IO.Exceptions.NamedPipeReadException.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.IO.Exceptions.NamedPipeReadException.html",
-          "hash": "StD8XlCmTTs+OI4DezRsWgU8jjpW/FHFHtuzp5mFoE8="
+          "relative_path": "api/Lachee.IO.Exceptions.NamedPipeReadException.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.IO.Exceptions.NamedPipeReadException",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.IO.Exceptions.NamedPipeWriteException.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.IO.Exceptions.NamedPipeWriteException.html",
-          "hash": "86gA9fvVb7QtvGnKHHcnGMyyj4xP50edoRqCyIzg9a8="
+          "relative_path": "api/Lachee.IO.Exceptions.NamedPipeWriteException.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.IO.Exceptions.NamedPipeWriteException",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.IO.Exceptions.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.IO.Exceptions.html",
-          "hash": "IbTQ6X7i2rOqI5zBMOYt13IShDEsvcwcbIE3iE65xAw="
+          "relative_path": "api/Lachee.IO.Exceptions.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.IO.Exceptions",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.IO.NamedPipeClientStream.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.IO.NamedPipeClientStream.html",
-          "hash": "It6QwEEKQXTIkyyz+87HNhosX+UV/wiaTlPuZTYbVcA="
+          "relative_path": "api/Lachee.IO.NamedPipeClientStream.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.IO.NamedPipeClientStream",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
       "source_relative_path": "api/Lachee.IO.yml",
       "output": {
         ".html": {
-          "relative_path": "api/Lachee.IO.html",
-          "hash": "ylM+XcnpqV/Azg4kc/1HqJWXQiiYCG3JHTlBzv95TiQ="
+          "relative_path": "api/Lachee.IO.html"
         }
       },
-      "is_incremental": false,
-      "version": ""
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Lachee.IO",
+      "Summary": null
     },
     {
       "type": "Toc",
       "source_relative_path": "api/toc.yml",
       "output": {
         ".html": {
-          "relative_path": "api/toc.html",
-          "hash": "1OL8MZmFbHpDN2VAj4S3oSWyz4enpRNA5XVZvmunKQc="
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
-      "log_codes": [
-        "InvalidFileLink"
-      ],
       "type": "Conceptual",
       "source_relative_path": "index.md",
       "output": {
         ".html": {
-          "relative_path": "index.html",
-          "hash": "fji7DCrq7FVnYvpfveE7FP9BqSxZNWC2CgLmcQGBxz4="
+          "relative_path": "index.html"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
-      "log_codes": [
-        "InvalidFileLink"
-      ],
       "type": "Toc",
       "source_relative_path": "manual/toc.yml",
       "output": {
         ".html": {
-          "relative_path": "manual/toc.html",
-          "hash": "o7Ogp1PEnULaz33YgMkRpldDtLyzvoO2yekCKkDGgLQ="
+          "relative_path": "manual/toc.html"
+        },
+        ".json": {
+          "relative_path": "manual/toc.json"
         }
       },
-      "is_incremental": false,
       "version": ""
     },
     {
@@ -825,58 +944,15 @@
       "source_relative_path": "toc.yml",
       "output": {
         ".html": {
-          "relative_path": "toc.html",
-          "hash": "9wORIznvRDSsGMJiasvgCK2kazcN58qF/XQZMUeuVJM="
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
         }
       },
-      "is_incremental": false,
       "version": ""
     }
   ],
-  "incremental_info": [
-    {
-      "status": {
-        "can_incremental": false,
-        "details": "Cannot build incrementally because last build info is missing.",
-        "incrementalPhase": "build",
-        "total_file_count": 0,
-        "skipped_file_count": 0,
-        "full_build_reason_code": "NoAvailableBuildCache"
-      },
-      "processors": {
-        "ConceptualDocumentProcessor": {
-          "can_incremental": false,
-          "incrementalPhase": "build",
-          "total_file_count": 1,
-          "skipped_file_count": 0
-        },
-        "ManagedReferenceDocumentProcessor": {
-          "can_incremental": false,
-          "incrementalPhase": "build",
-          "total_file_count": 63,
-          "skipped_file_count": 0
-        },
-        "TocDocumentProcessor": {
-          "can_incremental": false,
-          "details": "Processor TocDocumentProcessor cannot support incremental build because the processor doesn't implement ISupportIncrementalDocumentProcessor interface.",
-          "incrementalPhase": "build",
-          "total_file_count": 0,
-          "skipped_file_count": 0
-        }
-      }
-    },
-    {
-      "status": {
-        "can_incremental": false,
-        "details": "Cannot support incremental post processing, the reason is: should not trace intermediate info.",
-        "incrementalPhase": "postProcessing",
-        "total_file_count": 0,
-        "skipped_file_count": 0
-      },
-      "processors": {}
-    }
-  ],
-  "version_info": {},
   "groups": [
     {
       "xrefmap": "xrefmap.yml"
