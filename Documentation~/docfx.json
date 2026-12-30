@@ -9,6 +9,7 @@
             ],
             "globalNamespaceId": "Global",
             "dest": "api",
+            "allowCompilationErrors": true,
             "properties": {
                 "DefineConstants": "UNITY_EDITOR=1"
             }

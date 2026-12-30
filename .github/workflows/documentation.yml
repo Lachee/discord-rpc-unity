@@ -4,51 +4,40 @@ on:
   push:
     branches:
       - master
+  workflow_dispatch:
+
+permissions:
+  contents: write # Pushes to the gh-pages branch
+
+concurrency:
+  group: documentation
 
 jobs:
-  # Build the documentation
+  # Build the documentation and deploy it to the gh-pages branch
   build:
-    runs-on: windows-latest # Required by DocFX
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
-        
+        uses: actions/checkout@v7
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      # Pinned because the darkfx template depends on the assets of the default template
       - name: Install DocFX
-        run: | 
-          choco install -y docfx
-          docfx --version
+        run: dotnet tool install docfx --version 2.82.0 --tool-path "$RUNNER_TEMP/docfx"
 
       - name: Use README.md as index.md
         run: cp README.md Documentation~/index.md
 
       - name: Build
-        run: docfx Documentation~/docfx.json -t default,templates/darkfx
-
-      # Upload the generated documentation
-      - name: Upload site artifact
-        uses: actions/upload-artifact@v1
-        with:
-          name: _site
-          path: _site # Must equals the 'build.dest' value on your docfx.json
-
-  # Deploy the generated documentation to the gh-pages branch
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v2
-        
-
-      # Download the generated documentation
-      - name: Download site artifact
-        uses: actions/download-artifact@v1
-        with:
-          name: _site
+        run: '"$RUNNER_TEMP/docfx/docfx" Documentation~/docfx.json -t default,templates/darkfx'
 
       - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
-          publish_dir: _site
+          publish_dir: _site # Must equal the 'build.dest' value in docfx.json
