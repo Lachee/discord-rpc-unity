@@ -3,6 +3,7 @@ using DiscordRPC.IO;
 using DiscordRPC.Logging;
 using System;
 using Lachee.IO;
+using Lachee.IO.Exceptions;
 using System.IO;
 using System.Runtime.InteropServices;
 using System.Threading;
@@ -55,6 +56,10 @@ namespace Lachee.Discord.Control
 
         private bool AttemptConnection(int pipe, bool doSandbox = false)
         { 
+            //Clean up any previous stream that has since lost its connection
+            if (_stream != null && !_stream.IsConnected)
+                Close();
+
             //Make sure the stream is null
             if (_stream != null)
             {
@@ -90,6 +95,14 @@ namespace Lachee.Discord.Control
 
                 Logger.Info("Connected");
                 return true;
+            }
+            catch (NamedPipeOpenException e)
+            {
+                //This is expected when Discord is closed. The RPC connection reports the overall failure.
+                Logger.Info("Failed to connect to pipe {0}: {1}", pipe, e.Message);
+                ConnectedPipe = -1;
+                Close();
+                return false;
             }
             catch(Exception e)
             {
@@ -131,7 +144,20 @@ namespace Lachee.Discord.Control
             }
 
             //Try and read a frame
-            int length = _stream.Read(_buffer, 0, _buffer.Length);
+            int length;
+            try
+            {
+                length = _stream.Read(_buffer, 0, _buffer.Length);
+            }
+            catch (IOException io)
+            {
+                //The pipe is broken. This must not escape, otherwise the RPC connection skips its reconnect delay.
+                Logger.Warning("Failed to read frame, closing the pipe: {0}", io.Message);
+                Close();
+                frame = default(PipeFrame);
+                return false;
+            }
+
             Logger.Trace("Read {0} bytes", length);
 
             if (length == 0)
@@ -179,7 +205,9 @@ namespace Lachee.Discord.Control
             }
             catch (IOException io)
             {
-                Logger.Error("Failed to write frame because of a IO Exception: {0}", io.Message);
+                //The pipe is broken, so close it and let the RPC connection reconnect after its delay.
+                Logger.Warning("Failed to write frame, closing the pipe: {0}", io.Message);
+                Close();
             }
             catch (ObjectDisposedException)
             {

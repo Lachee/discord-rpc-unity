@@ -55,7 +55,6 @@ namespace Lachee.IO
         {
             ptr = Native.CreateClient();
             PipeName = FormatPipe(server, pipeName);
-            Console.WriteLine("Created new NamedPipeClientStream '{0}' => '{1}'", pipeName, PipeName);
         }
         
         ~NamedPipeClientStream()
@@ -242,6 +241,9 @@ namespace Lachee.IO
             #region State Control
 
             [DllImport(LIBRARY_NAME, EntryPoint = "isConnected", CharSet = CharSet.Ansi, CallingConvention = CallingConvention.Cdecl)]
+            // The native function returns a 1 byte C++ bool. Without this it is read as a 4 byte BOOL,
+            // which includes garbage from the upper bits and reports closed pipes as connected.
+            [return: MarshalAs(UnmanagedType.I1)]
             public static extern bool IsConnected([MarshalAs(UnmanagedType.SysInt)] IntPtr client);
 
             [DllImport(LIBRARY_NAME, EntryPoint = "open", CharSet = CharSet.Ansi, CallingConvention = CallingConvention.Cdecl)]
